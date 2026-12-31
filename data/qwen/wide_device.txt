@@ -1,0 +1,57 @@
+init_us 7749704.5
+position 0 calls 1044 us 323175.6 predicted -1
+position 1 calls 1044 us 313252.2 predicted -1
+position 2 calls 1044 us 329343.1 predicted -1
+position 3 calls 1044 us 337399.0 predicted -1
+position 4 calls 1044 us 320841.0 predicted -1
+position 5 calls 1044 us 325747.8 predicted -1
+position 6 calls 1044 us 325583.2 predicted -1
+position 7 calls 1044 us 330500.8 predicted -1
+position 8 calls 1044 us 327970.3 predicted -1
+position 9 calls 1044 us 327874.0 predicted -1
+position 10 calls 1044 us 320165.0 predicted -1
+position 11 calls 1044 us 319363.0 predicted -1
+position 12 calls 1044 us 330446.1 predicted -1
+position 13 calls 1044 us 321549.4 predicted -1
+position 14 calls 1044 us 311937.6 predicted -1
+position 15 calls 1044 us 328463.5 predicted -1
+position 16 calls 1044 us 339004.6 predicted -1
+position 17 calls 1044 us 319309.3 predicted -1
+position 18 calls 1044 us 325458.3 predicted -1
+position 19 calls 1044 us 322895.6 predicted -1
+position 20 calls 1044 us 312650.2 predicted -1
+position 21 calls 1044 us 312253.8 predicted -1
+position 22 calls 1044 us 322968.2 predicted -1
+position 23 calls 1083 us 340531.8 predicted 785
+position 24 calls 1083 us 319820.4 predicted 6722
+position 25 calls 1083 us 325395.0 predicted 315
+position 26 calls 1083 us 325656.9 predicted 9625
+position 27 calls 1083 us 329666.5 predicted 374
+position 28 calls 1083 us 346654.5 predicted 12095
+position 29 calls 1083 us 322439.6 predicted 13
+position 30 calls 1083 us 320052.9 predicted 151645
+verified_bytes 16289792
+projection_flushes 14812 bytes 127262720
+parts_us pack 642114.6 flush 338199.3 guards 1111375.5 readback 928302.6 compare 8415.4 other 890892.3
+add 2232 sync_us 287680.4
+gate1536 0 sync_us 0.0
+gate4 1116 sync_us 173749.0
+gate4096 0 sync_us 0.0
+headrot 0 sync_us 0.0
+linear2560 8 sync_us 1293.6
+linear2560x2 2232 sync_us 375203.6
+linear2560x3 2232 sync_us 424149.4
+linear2560x4 0 sync_us 0.0
+linear2560x8 5876 sync_us 1606888.7
+linear4096 0 sync_us 0.0
+linear4096x2 0 sync_us 0.0
+linear4096x3 0 sync_us 0.0
+linear4096x5 1116 sync_us 309247.0
+linear9728 1116 sync_us 233884.8
+linear9728x2 2232 sync_us 600020.9
+rms 2240 sync_us 308564.1
+rot2 5580 sync_us 779635.9
+score128 0 sync_us 0.0
+score4 2232 sync_us 362332.8
+value128 0 sync_us 0.0
+value2 4464 sync_us 696419.5

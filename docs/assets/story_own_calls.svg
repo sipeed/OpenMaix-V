@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">OpenMaix-V 自有编译器 5 层 stories260K 实板整步耗时对照（8 步中位，ms/词）</title>
+<desc id="desc">全部核心算子由 OpenMaix-V 自有编译器生成 · 各版均为 8/8 词元全中且与本地模拟 trace 逐字节一致</desc>
+<style>
+text{font:12px "Noto Sans CJK SC","Microsoft Yahei",sans-serif;fill:#142e43}
+.h{font-weight:700;font-size:15px;text-anchor:middle}
+.sub{font-size:11.5px;fill:#425c72;text-anchor:middle}
+.rowt{font-weight:700;font-size:12.5px}
+.val{font-size:11px;font-weight:600;fill:#142e43}
+.foot{font-size:10.8px;fill:#425c72;text-anchor:middle}
+.bg{fill:#e8eff5}.c_tot{fill:#193d59}.c_api{fill:#116856}.c_rest{fill:#c27c2c}
+</style>
+<rect width="920" height="540" rx="14" fill="#f5f8fa"/>
+<text x="460" y="28" class="h">OpenMaix-V 自有编译器 5 层 stories260K 实板整步耗时对照（8 步中位，ms/词）</text>
+<text x="460" y="47" class="sub">全部核心算子由 OpenMaix-V 自有编译器生成 · 各版均为 8/8 词元全中且与本地模拟 trace 逐字节一致</text>
+<rect class="c_tot" x="155" y="59" width="13" height="10" rx="2"/>
+<text x="174" y="68" style="font-size:11px;fill:#425c72">整步中位</text>
+<rect class="c_api" x="345" y="59" width="13" height="10" rx="2"/>
+<text x="364" y="68" style="font-size:11px;fill:#425c72">同步 NPU API 中位</text>
+<rect class="c_rest" x="555" y="59" width="13" height="10" rx="2"/>
+<text x="574" y="68" style="font-size:11px;fill:#425c72">其余（搬运/打包/主机）中位</text>
+<rect x="26" y="78" width="868" height="412" rx="10" fill="#ffffff" stroke="#bccfda" stroke-width="1.5"/>
+<text x="48" y="104" class="rowt">线性 34 次/步（同轮 A）</text>
+<rect class="bg" x="48" y="112" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="112" width="261.4" height="11" rx="3"/>
+<text x="570" y="121.5" class="val">6.150 ms (6.07–6.67)</text>
+<rect class="bg" x="48" y="127" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="127" width="163.2" height="9" rx="2"/>
+<text x="570" y="135" class="val">API 3.840 ms · 其余 2.320 ms</text>
+<rect class="bg" x="48" y="139" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="139" width="98.6" height="9" rx="2"/>
+<text x="48" y="172" class="rowt">线性 21 次/步（同轮 A，−21.7%）</text>
+<rect class="bg" x="48" y="180" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="180" width="204.4" height="11" rx="3"/>
+<text x="570" y="189.5" class="val">4.810 ms (4.27–5.81)</text>
+<rect class="bg" x="48" y="195" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="195" width="124.5" height="9" rx="2"/>
+<text x="570" y="203" class="val">API 2.930 ms · 其余 1.890 ms</text>
+<rect class="bg" x="48" y="207" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="207" width="80.3" height="9" rx="2"/>
+<text x="48" y="240" class="rowt">融合 21 次/步（分轮 B，RMSNorm+门控+残差上芯）</text>
+<rect class="bg" x="48" y="248" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="248" width="184.9" height="11" rx="3"/>
+<text x="570" y="257.5" class="val">4.350 ms (4.234–5.045)</text>
+<text x="48" y="272" style="font-size:10.8px;fill:#60778a">（未单独拆出 API / 主机分项）</text>
+<text x="48" y="296" class="rowt">Heads 1 头/次 · 61 次/步（同轮 C，RoPE+注意力上芯）</text>
+<rect class="bg" x="48" y="304" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="304" width="479.7" height="11" rx="3"/>
+<text x="570" y="313.5" class="val">11.286 ms (10.729–11.771)</text>
+<rect class="bg" x="48" y="319" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="319" width="315.5" height="9" rx="2"/>
+<text x="570" y="327" class="val">API 7.423 ms · 其余 3.817 ms</text>
+<rect class="bg" x="48" y="331" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="331" width="162.2" height="9" rx="2"/>
+<text x="48" y="364" class="rowt">Heads 2 头/次 · 41 次/步（同轮 C，双核注意力）</text>
+<rect class="bg" x="48" y="372" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="372" width="339.7" height="11" rx="3"/>
+<text x="570" y="381.5" class="val">7.993 ms (7.766–9.612)</text>
+<rect class="bg" x="48" y="387" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="387" width="215.3" height="9" rx="2"/>
+<text x="570" y="395" class="val">API 5.065 ms · 其余 2.905 ms</text>
+<rect class="bg" x="48" y="399" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="399" width="123.5" height="9" rx="2"/>
+<text x="48" y="432" class="rowt">Heads 4 头/次 · 31 次/步（同轮 C，四核注意力）</text>
+<rect class="bg" x="48" y="440" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="440" width="276.0" height="11" rx="3"/>
+<text x="570" y="449.5" class="val">6.494 ms (6.444–7.355)</text>
+<rect class="bg" x="48" y="455" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="455" width="173.1" height="9" rx="2"/>
+<text x="570" y="463" class="val">API 4.072 ms · 其余 2.430 ms</text>
+<rect class="bg" x="48" y="467" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="467" width="103.3" height="9" rx="2"/>
+<text x="460" y="510" class="foot">主机均保留词嵌入查表、位置表、KV 缓存、打包、验界与选词；融合 21 次版分轮未拆 API/主机分项。</text>
+<text x="460" y="527" class="foot">注：独立 8 步中位数不可直接相加或跨轮直接作差归因；仅覆盖固定 BOS=1 的 8 步小模型。</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img" aria-labelledby="title desc">
+<title id="title">Level 2 Minimal End-to-End Model stories260K Verification Loop</title>
+<desc id="desc">Shows the 260,032-parameter 5-layer Transformer pipeline across pure-Python greedy decode, 8-token ONNX score checks, OpenMaix-V self-compiled board runs, and single-step external KV decode with cache audit.</desc>
+<style>
+text{font:13px "DejaVu Sans","Liberation Sans",Arial,sans-serif;fill:#142e43;text-anchor:middle}
+.h{font-weight:700;font-size:15.5px}.t{font-weight:700;font-size:13.5px}.s{font-size:11.5px;fill:#425c72}
+.w{fill:#ffffff;font-weight:700;font-size:13.5px}.ws{font-size:11px;fill:#dcebf5}
+.box{fill:#ffffff;stroke:#bccfda;stroke-width:1.5}.navy{fill:#193d59}.teal{fill:#116856}.soft{fill:#e8f5f1;stroke:#157762;stroke-width:1.5}
+.arr{fill:none;stroke:#157762;stroke-width:2.5}
+</style>
+<rect width="880" height="340" rx="16" fill="#f5f8fa"/>
+<text x="440" y="32" class="h">Level 2 · stories260K (260,032 Params) End-to-End Verification</text>
+
+<rect class="box" x="28" y="52" width="144" height="62" rx="9"/>
+<text x="100" y="77" class="t">Embedding</text>
+<text x="100" y="98" class="s">512 × 64 table</text>
+
+<rect class="navy" x="202" y="52" width="446" height="62" rx="9"/>
+<text x="425" y="77" class="w" style="font-size:12px">5 × Transformer Layers (GQA 8Q/4KV + RoPE + KV + SwiGLU)</text>
+<text x="425" y="98" class="ws">RMSNorm → QKV &amp; RoPE → Causal Attention → 172-dim SwiGLU → Residual</text>
+
+<rect class="box" x="678" y="52" width="174" height="62" rx="9"/>
+<text x="765" y="77" class="t">Vocab Logits</text>
+<text x="765" y="98" class="s">Logits [T, 512] · T=1/8</text>
+
+<path class="arr" d="M172 83H202M648 83H678"/>
+
+<rect class="soft" x="28" y="148" width="256" height="122" rx="11"/>
+<text x="156" y="176" class="t">10 · Pure-Python Ref</text>
+<text x="156" y="200" class="s">story.py BOS greedy decode</text>
+<text x="156" y="222" class="s">64 tokens match upstream text</text>
+<text x="156" y="246" class="s">Pinned SHA-256 weight checks</text>
+
+<rect class="teal" x="312" y="148" width="256" height="122" rx="11"/>
+<text x="440" y="176" class="w">11–12 · ONNX + Self-Compiled</text>
+<text x="440" y="200" class="ws">16 tensors match CPU reference</text>
+<text x="440" y="222" class="ws">Self-compiled 8-step bit-exact</text>
+<text x="440" y="246" class="ws">compare_story.py 8/8 top-1 OK</text>
+
+<rect class="soft" x="596" y="148" width="256" height="122" rx="11"/>
+<text x="724" y="176" class="t">13–14 · KV Decode &amp; Audit</text>
+<text x="724" y="200" class="s">External 5-layer KV 88/88 OK</text>
+<text x="724" y="222" class="s">Cleared-cache anti-example</text>
+<text x="724" y="246" class="s">check_cache.py audits 200 files</text>
+
+<path class="arr" d="M284 209H312M568 209H596"/>
+<text x="440" y="302" class="s">OpenMaix-V self-compiled graphs matched 8/8 tokens on silicon (fused 4.35 ms/step) and passed 512-step runs across four formats.</text>
+<text x="440" y="324" class="s">Five tests for steps 12 and 14 use synthetic data. Full generation needs the specified weights and vocabulary.</text>
+</svg>

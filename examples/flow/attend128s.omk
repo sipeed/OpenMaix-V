@@ -1,0 +1,31 @@
+# One query head of 128 values against up to 128 cached positions (rows of K), BF16 inputs, FP32 results.
+# K is position-major [128 positions][128], V is dimension-major [128][128 positions]; unused positions are zero.
+# Factor = HALF of log2(e)/sqrt(128) for every position, Mask = 0 for valid and -120 for unused positions.
+# The exponent is taken at half scale, normalised, squared and normalised again: the same softmax, but scores may
+# be twice as large before 2^x leaves the FP32 range, and no maximum has to be known beforehand.
+# P and P2 are the projection parameter beats (zeros, then ones). One holds 128 ones and only changes the type.
+input Q bf16 128
+input K bf16 16384
+input P f32 256
+input Factor f32 128
+input Mask f32 128
+input Pad f32 8
+input Table u8 1728
+input One f32 128
+input V bf16 16384
+input P2 f32 256
+project Scores Q K P
+fma Bits Scores Factor Mask
+exp2 Numerator Bits Table
+sum Z Numerator
+add Safe Z Pad
+recip Inv Safe
+scale Half Numerator Inv
+mul Square Half Half
+sum Z2 Square
+add Safe2 Z2 Pad
+recip Inv2 Safe2
+scale Probability Square Inv2
+mul.bf16 Weights Probability One
+project Y Weights V P2
+return Scores Probability Y

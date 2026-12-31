@@ -1,0 +1,14 @@
+# Input is a single row of centered natural logits in [-60,0].
+# C is a one-beat argument with log2(e) in the first element.
+# Pad holds 0 followed by seven 1s to keep the unused reciprocal lanes finite.
+input X f32 $N
+input C f32 8
+input Pad f32 8
+input T u8 1728
+scale Z X C
+exp2 V Z T
+sum Denominator V
+add Safe Denominator Pad
+recip Inverse Safe
+scale Y V Inverse
+return Y

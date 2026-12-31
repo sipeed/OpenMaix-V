@@ -1,0 +1,269 @@
+{
+  "host_only": true,
+  "records": [
+    {
+      "position": 0,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 4.169921875,
+      "min_cosine": 0.9999999809270589,
+      "relative_l2": 0.0004497188972878307
+    },
+    {
+      "position": 1,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 1.2864227294921875,
+      "min_cosine": 0.9999381216195379,
+      "relative_l2": 0.011285591408140517
+    },
+    {
+      "position": 2,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 2.6371002197265625,
+      "min_cosine": 0.9999405978936903,
+      "relative_l2": 0.0118297141396101
+    },
+    {
+      "position": 3,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.611968994140625,
+      "min_cosine": 0.99999419640116,
+      "relative_l2": 0.0035617289222771523
+    },
+    {
+      "position": 4,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.154541015625,
+      "min_cosine": 0.9999975005733207,
+      "relative_l2": 0.0022367227803880008
+    },
+    {
+      "position": 5,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.32830810546875,
+      "min_cosine": 0.9999960766065161,
+      "relative_l2": 0.002825311324443839
+    },
+    {
+      "position": 6,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.26568603515625,
+      "min_cosine": 0.9999938444256865,
+      "relative_l2": 0.0035962603713355474
+    },
+    {
+      "position": 7,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.31329345703125,
+      "min_cosine": 0.9999975496540552,
+      "relative_l2": 0.0023648329814376845
+    },
+    {
+      "position": 8,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.4296722412109375,
+      "min_cosine": 0.9999908323868246,
+      "relative_l2": 0.004283441693499758
+    },
+    {
+      "position": 9,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.3032989501953125,
+      "min_cosine": 0.999975239873807,
+      "relative_l2": 0.0070442625807828575
+    },
+    {
+      "position": 10,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 3.9537200927734375,
+      "min_cosine": 0.9998772864765044,
+      "relative_l2": 0.017265465077338477
+    },
+    {
+      "position": 11,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 1.403167724609375,
+      "min_cosine": 0.9999868610137777,
+      "relative_l2": 0.006137143671233318
+    },
+    {
+      "position": 12,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.5699005126953125,
+      "min_cosine": 0.9999840861090283,
+      "relative_l2": 0.005658526123810646
+    },
+    {
+      "position": 13,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.29351806640625,
+      "min_cosine": 0.9999852421487363,
+      "relative_l2": 0.005630174757477114
+    },
+    {
+      "position": 14,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.83551025390625,
+      "min_cosine": 0.9999605958912856,
+      "relative_l2": 0.009354373833081827
+    },
+    {
+      "position": 15,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.379974365234375,
+      "min_cosine": 0.9999475597640636,
+      "relative_l2": 0.010278674218080533
+    },
+    {
+      "position": 16,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 1.53851318359375,
+      "min_cosine": 0.99993301023194,
+      "relative_l2": 0.011582947897986962
+    },
+    {
+      "position": 17,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.30362701416015625,
+      "min_cosine": 0.9999490878978053,
+      "relative_l2": 0.010569832262178894
+    },
+    {
+      "position": 18,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.58404541015625,
+      "min_cosine": 0.9999531967636847,
+      "relative_l2": 0.010120025899852253
+    },
+    {
+      "position": 19,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.48535585403442383,
+      "min_cosine": 0.9999631301334717,
+      "relative_l2": 0.008637524946476892
+    },
+    {
+      "position": 20,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 1.5004119873046875,
+      "min_cosine": 0.9998390532454221,
+      "relative_l2": 0.01836954128090461
+    },
+    {
+      "position": 21,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.851409912109375,
+      "min_cosine": 0.9999145888840362,
+      "relative_l2": 0.013104554281590833
+    },
+    {
+      "position": 22,
+      "kind": "state",
+      "different": 2560,
+      "max_abs": 0.8811798095703125,
+      "min_cosine": 0.9999541557777604,
+      "relative_l2": 0.0097384537160367
+    },
+    {
+      "position": 23,
+      "kind": "logits",
+      "different": 151936,
+      "max_abs": 0.3983116149902344,
+      "min_cosine": 0.9992471458315246,
+      "relative_l2": 0.040584122107254345,
+      "same_choice": true,
+      "gap": 12.689983367919922
+    },
+    {
+      "position": 24,
+      "kind": "logits",
+      "different": 151934,
+      "max_abs": 0.13153839111328125,
+      "min_cosine": 0.9999853912275831,
+      "relative_l2": 0.005406315471642812,
+      "same_choice": true,
+      "gap": 18.65090560913086
+    },
+    {
+      "position": 25,
+      "kind": "logits",
+      "different": 151934,
+      "max_abs": 0.16398239135742188,
+      "min_cosine": 0.999987029767836,
+      "relative_l2": 0.007624279780496694,
+      "same_choice": true,
+      "gap": 20.675975799560547
+    },
+    {
+      "position": 26,
+      "kind": "logits",
+      "different": 151933,
+      "max_abs": 0.16312384605407715,
+      "min_cosine": 0.9999942083708522,
+      "relative_l2": 0.0038532984451669183,
+      "same_choice": true,
+      "gap": 16.127553939819336
+    },
+    {
+      "position": 27,
+      "kind": "logits",
+      "different": 151935,
+      "max_abs": 0.1111745834350586,
+      "min_cosine": 0.9999948453231347,
+      "relative_l2": 0.0032170503753912523,
+      "same_choice": true,
+      "gap": 20.77165412902832
+    },
+    {
+      "position": 28,
+      "kind": "logits",
+      "different": 151935,
+      "max_abs": 0.1868886947631836,
+      "min_cosine": 0.9999937006858793,
+      "relative_l2": 0.004028855943420871,
+      "same_choice": true,
+      "gap": 12.516769409179688
+    },
+    {
+      "position": 29,
+      "kind": "logits",
+      "different": 151936,
+      "max_abs": 0.11887454986572266,
+      "min_cosine": 0.9999786074788831,
+      "relative_l2": 0.006550135987852811,
+      "same_choice": true,
+      "gap": 23.913076400756836
+    },
+    {
+      "position": 30,
+      "kind": "logits",
+      "different": 151936,
+      "max_abs": 0.13109302520751953,
+      "min_cosine": 0.9999846057425095,
+      "relative_l2": 0.006294209046782466,
+      "same_choice": true,
+      "gap": 15.446907043457031
+    }
+  ]
+}

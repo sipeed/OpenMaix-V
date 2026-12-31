@@ -1,0 +1,15 @@
+# X contains scores in base two, centered by the host; invalid positions are -100.
+input X f32 128
+input Pad f32 8
+input Table u8 1728
+input One f32 128
+input V bf16 16384
+input P f32 256
+exp2 Numerator X Table
+sum Z Numerator
+add Safe Z Pad
+recip Inv Safe
+scale Probability Numerator Inv
+mul.bf16 Weights Probability One
+project Y Weights V P
+return Probability Y

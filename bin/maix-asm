@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""maix-asm: unified OpenMaix control-word compiler, assembler, and tile planner."""
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SUBCOMMANDS = {
+    "graph": ("optional.graph", []),
+    "stream": ("optional.stream_cores", []),
+    "g128-pack": ("optional.g128_pack", []),
+    "line": ("tools.linec", []),
+    "link-line": ("optional.link_line", []),
+    "compile": ("tools.controlc", []),
+    "control": ("tools.control", []),
+    "unpack": ("tools.control", ["unpack"]),
+    "pack": ("tools.control", ["pack"]),
+    "layout": ("tools.control", ["layout"]),
+    "assemble": ("tools.dispatch", ["assemble"]),
+    "listing": ("tools.dispatch", ["listing"]),
+    "flowasm": ("tools.flowasm", []),
+    "tiles": ("tools.tiles", []),
+}
+
+
+def main(argv=None):
+    args = list(sys.argv[1:] if argv is None else argv)
+    if not args or args[0] in ("-h", "--help"):
+        print("usage: maix-asm <subcommand> [args...]")
+        print("subcommands: " + ", ".join(SUBCOMMANDS))
+        return 0
+    sub = args[0]
+    if sub not in SUBCOMMANDS:
+        print(f"maix-asm: unknown subcommand '{sub}' (choose from {', '.join(SUBCOMMANDS)})", file=sys.stderr)
+        return 2
+    mod, prefix = SUBCOMMANDS[sub]
+    env = os.environ.copy()
+    env["PYTHONPATH"] = str(ROOT) + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
+    proc = subprocess.run([sys.executable, "-B", "-m", mod] + prefix + args[1:], env=env)
+    return proc.returncode
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

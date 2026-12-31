@@ -1,0 +1,12 @@
+WAIT_AUTH 3
+WAIT 1, 9
+SEMAPHORE 2, -1
+LDM r2, 8
+MV r3, r2
+SLEEP 2
+BRANCH_Z r3, zero
+JUMP done
+zero: LDI r3, -1
+done: NOP
+BARRIER 0
+EXIT

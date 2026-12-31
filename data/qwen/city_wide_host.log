@@ -1,0 +1,70 @@
+init_us 15917995.7
+position 0 calls 1044 us 23308924.4 predicted -1
+position 1 calls 1044 us 22729036.9 predicted -1
+position 2 calls 1044 us 23018334.4 predicted -1
+position 3 calls 1044 us 22532195.9 predicted -1
+position 4 calls 1044 us 23058119.7 predicted -1
+position 5 calls 1044 us 23023915.2 predicted -1
+position 6 calls 1044 us 23592114.3 predicted -1
+position 7 calls 1044 us 23132695.8 predicted -1
+position 8 calls 1044 us 23312093.4 predicted -1
+position 9 calls 1044 us 23143729.8 predicted -1
+position 10 calls 1044 us 22997925.1 predicted -1
+position 11 calls 1044 us 22758916.2 predicted -1
+position 12 calls 1044 us 23591465.2 predicted -1
+position 13 calls 1044 us 22853308.4 predicted -1
+position 14 calls 1044 us 22879726.7 predicted -1
+position 15 calls 1044 us 23579400.6 predicted -1
+position 16 calls 1044 us 24288715.2 predicted -1
+position 17 calls 1044 us 22957704.4 predicted -1
+position 18 calls 1044 us 23179035.3 predicted -1
+position 19 calls 1044 us 23136250.5 predicted -1
+position 20 calls 1044 us 23007137.4 predicted -1
+position 21 calls 1044 us 23520003.1 predicted -1
+position 22 calls 1044 us 22900953.6 predicted -1
+position 23 calls 1044 us 23100557.9 predicted -1
+position 24 calls 1044 us 23519120.9 predicted -1
+position 25 calls 1044 us 22928896.1 predicted -1
+position 26 calls 1044 us 22857356.7 predicted -1
+position 27 calls 1044 us 22822814.8 predicted -1
+position 28 calls 1044 us 23098734.2 predicted -1
+position 29 calls 1044 us 23639976.0 predicted -1
+position 30 calls 1083 us 23814973.5 predicted 4913
+position 31 calls 1083 us 24689434.3 predicted 8926
+position 32 calls 1083 us 24405125.1 predicted 788
+position 33 calls 1083 us 24741331.4 predicted 330
+position 34 calls 1083 us 24396948.3 predicted 104130
+position 35 calls 1083 us 24217902.3 predicted 497
+position 36 calls 1083 us 24324454.7 predicted 330
+position 37 calls 1083 us 24196338.7 predicted 1830
+position 38 calls 1083 us 24303892.3 predicted 788
+position 39 calls 1083 us 24111686.5 predicted 220
+position 40 calls 1083 us 24968155.5 predicted 18
+position 41 calls 1083 us 24656119.8 predicted 92
+position 42 calls 1083 us 23804444.5 predicted 151645
+generation prompt 31 predicted 13 stop eos
+verified_bytes 23752192
+projection_flushes 20618 bytes 176896000
+parts_us pack 565716.9 flush 466075.3 guards 356643.0 readback 265945.3 compare 5168.4 other 622282.0
+add 3096 sync_us 3277552.0
+gate1536 0 sync_us 0.0
+gate4 1548 sync_us 8743910.0
+gate4096 0 sync_us 0.0
+headrot 0 sync_us 0.0
+linear2560 13 sync_us 64249.3
+linear2560x2 3096 sync_us 31741620.6
+linear2560x3 3096 sync_us 46914093.7
+linear2560x4 0 sync_us 0.0
+linear2560x8 8221 sync_us 318925597.6
+linear4096 0 sync_us 0.0
+linear4096x2 0 sync_us 0.0
+linear4096x3 0 sync_us 0.0
+linear4096x5 1548 sync_us 61212789.8
+linear9728 1548 sync_us 29913379.7
+linear9728x2 3096 sync_us 115794336.3
+rms 3109 sync_us 7192177.6
+rot2 7740 sync_us 61042431.0
+score128 0 sync_us 0.0
+score4 3096 sync_us 133045522.1
+value128 0 sync_us 0.0
+value2 6192 sync_us 190950474.4

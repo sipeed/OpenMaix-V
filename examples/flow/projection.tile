@@ -1,0 +1,1 @@
+projection rows=1 channels=1 slots=2 cores=2 weights=s4 ocm=64

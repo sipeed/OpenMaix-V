@@ -1,0 +1,90 @@
+[
+  {
+    "id": "linear.shape",
+    "scope": "线性投影",
+    "claim": "输入为两行三列，权重为两行三列。加上偏置后，输出是 [[0,-2],[7,1]]。",
+    "avoid": "这里按输出行存储权重。文件中的形状不说明设备布局。",
+    "en": "The two input rows and two weight rows each have three columns. Adding bias gives [[0,-2],[7,1]]. This example does not specify a device layout.",
+    "source": "linear.shape",
+    "doc": "examples/linear.json",
+    "command": "python3 -B guide.py check examples/linear.json",
+    "exit_code": 0
+  },
+  {
+    "id": "linear.layout",
+    "scope": "布局检查",
+    "claim": "转置过的示例权重与输入宽度不符。检查命令应退出 2，并提示 weight must be [out,in]。",
+    "avoid": "这是故意构造的错误输入，不能当作正常输出。",
+    "en": "The transposed fixture must fail with status 2 and a weight layout error. This is an intentional negative test.",
+    "source": "linear.layout",
+    "doc": "examples/wrong_layout.json",
+    "command": "python3 -B guide.py check examples/wrong_layout.json",
+    "exit_code": 2
+  },
+  {
+    "id": "norm.rms",
+    "scope": "RMSNorm",
+    "claim": "先求每行的平方均值，再加 0.00001、开平方。第二行全零，归一化后仍是零。",
+    "avoid": "此例使用浮点参考计算，无法证明低精度舍入一致。",
+    "en": "RMSNorm adds 0.00001 to each row mean square before taking its square root. The zero row stays zero. Low-precision rounding is outside this test.",
+    "source": "norm.rms",
+    "doc": "examples/rmsnorm.json",
+    "command": "python3 -B guide.py check examples/rmsnorm.json",
+    "exit_code": 0
+  },
+  {
+    "id": "attention.causal",
+    "scope": "因果注意力",
+    "claim": "第一个查询只能看到第一个值向量，所以第一行输出为 [2,4]。",
+    "avoid": "两个位置的例子不测长上下文速度。",
+    "en": "Only the first value is visible to the first query, so the first output is [2,4]. Two positions do not measure long-context speed.",
+    "source": "attention.causal",
+    "doc": "examples/attention.json",
+    "command": "python3 -B guide.py check examples/attention.json",
+    "exit_code": 0
+  },
+  {
+    "id": "schedule.overlap",
+    "scope": "缓冲区调度",
+    "claim": "双缓冲示例的任务时长相加为 24，按依赖重叠后为 18。",
+    "avoid": "时间单位由样例指定，不能换算成实板节省的秒数。",
+    "en": "The double-buffer example takes 24 units in series and 18 with overlap. Its time units are not measured seconds.",
+    "source": "schedule.overlap",
+    "doc": "examples/two_slots.json",
+    "command": "python3 -B schedule.py examples/two_slots.json",
+    "exit_code": 0
+  },
+  {
+    "id": "schedule.hazard",
+    "scope": "缓冲区冲突",
+    "claim": "compute0 和 read2 在时间区间 [6,8) 访问同一个缓冲区 A，至少一个任务写入。",
+    "avoid": "总时长仍为 18。只检查总时长会漏掉冲突。",
+    "en": "compute0 and read2 conflict on buffer A in [6,8). The total remains 18, so elapsed time alone misses this hazard.",
+    "source": "schedule.hazard",
+    "doc": "examples/overwrite_hazard.json",
+    "command": "python3 -B schedule.py examples/overwrite_hazard.json",
+    "exit_code": 0
+  },
+  {
+    "id": "compiler.control",
+    "scope": "循环与分支",
+    "claim": "嵌套循环测试覆盖两种分支、零次迭代与 32 位无符号回绕。",
+    "avoid": "只覆盖项目控制语言子集。",
+    "en": "Tests cover both branch directions, zero iterations and unsigned 32-bit wraparound in the supported control language subset.",
+    "source": "compiler.control",
+    "doc": "tests/test_controlc.py",
+    "command": "python3 -B -m unittest discover -s tests -p test_controlc.py",
+    "exit_code": 0
+  },
+  {
+    "id": "sim.flow",
+    "scope": "字段往返",
+    "claim": "逐位构造控制字，拆包后再封包，并检查字段超宽时报错。",
+    "avoid": "往返一致只验证编码逻辑，不能证明每条指令已经上板。",
+    "en": "The field tests check bitwise round trips and rejection of oversized fields. They do not imply device coverage.",
+    "source": "sim.flow",
+    "doc": "tests/test_flow.py",
+    "command": "python3 -B -m unittest discover -s tests -p test_flow.py",
+    "exit_code": 0
+  }
+]

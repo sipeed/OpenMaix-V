@@ -1,0 +1,48 @@
+{
+  "elements": 259328,
+  "padded_codes": 265728,
+  "scales": 8304,
+  "above_grid": 2384,
+  "runs": {
+    "1": {
+      "count": 512,
+      "same": 487,
+      "first_mismatch": 28,
+      "min_cos": 0.989169814897598,
+      "mean_cos": 0.999425156222671,
+      "mean_kl": 0.009027029800277978,
+      "greedy_target_ppl": 1.6628529678112198,
+      "free_first": 28
+    },
+    "291": {
+      "count": 511,
+      "same": 476,
+      "first_mismatch": 6,
+      "min_cos": 0.9841352972382469,
+      "mean_cos": 0.9994154853365002,
+      "mean_kl": 0.008721783144851902,
+      "greedy_target_ppl": 1.7405435037735801,
+      "free_first": 6
+    },
+    "338": {
+      "count": 511,
+      "same": 481,
+      "first_mismatch": 2,
+      "min_cos": 0.9898775631039692,
+      "mean_cos": 0.99950546883849,
+      "mean_kl": 0.009357605739806247,
+      "greedy_target_ppl": 1.7478878913042797,
+      "free_first": 2
+    },
+    "385": {
+      "count": 511,
+      "same": 492,
+      "first_mismatch": 6,
+      "min_cos": 0.9912226101360297,
+      "mean_cos": 0.9994464617467943,
+      "mean_kl": 0.00925210112274922,
+      "greedy_target_ppl": 1.6930291730555556,
+      "free_first": 6
+    }
+  }
+}

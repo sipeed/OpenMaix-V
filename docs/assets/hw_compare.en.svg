@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" role="img" aria-labelledby="title desc">
+<title id="title">Representative Hardware Comparison: AMD Ryzen AI Max+ 395, RTX 5090, and Maix-V</title>
+<desc id="desc">Visual bar comparison of memory capacity ceilings, theoretical bandwidth, and model fit across unified APU, discrete GPU, and Maix-V NPU platforms.</desc>
+<style>
+text{font:12.5px "DejaVu Sans","Liberation Sans",Arial,sans-serif;fill:#142e43}
+.c{text-anchor:middle}.r{text-anchor:end}
+.h{font-weight:700;font-size:15.5px;text-anchor:middle}.t{font-weight:700;font-size:13.5px}.s{font-size:11px;fill:#425c72}
+.card{fill:#ffffff;stroke:#bccfda;stroke-width:1.5}.npu{fill:#e8f5f1;stroke:#157762;stroke-width:2}
+.bg{fill:#e6eef4}.b_amd{fill:#5a7d9a}.b_gpu{fill:#193d59}.b_npu{fill:#116856}.b_warn{fill:#c25934}
+</style>
+<rect width="880" height="390" rx="16" fill="#f5f8fa"/>
+<text x="440" y="32" class="h">Platform Trade-Offs: Capacity Sets Model Size; Bandwidth &amp; Compute Set Speed</text>
+
+<!-- Left: Capacity -->
+<rect class="card" x="28" y="52" width="402" height="178" rx="12"/>
+<text x="46" y="78" class="t">Memory Capacity Ceiling (Model Fit)</text>
+
+<text x="46" y="108">RTX 5090 (Discrete GDDR7)</text>
+<text x="412" y="108" class="r" style="font-weight:700;fill:#c25934">32 GB</text>
+<rect class="bg" x="46" y="115" width="366" height="16" rx="4"/>
+<rect class="b_warn" x="46" y="115" width="91" height="16" rx="4"/>
+
+<text x="46" y="152">AMD Ryzen AI Max+ 395</text>
+<text x="412" y="152" class="r" style="font-weight:700">Up to 128 GB</text>
+<rect class="bg" x="46" y="159" width="366" height="16" rx="4"/>
+<rect class="b_amd" x="46" y="159" width="366" height="16" rx="4"/>
+
+<text x="46" y="196">MaixStation (Maix-V)</text>
+<text x="412" y="196" class="r" style="font-weight:700;fill:#0f5c4c">Up to 128 GB</text>
+<rect class="bg" x="46" y="203" width="366" height="16" rx="4"/>
+<rect class="b_npu" x="46" y="203" width="366" height="16" rx="4"/>
+
+<line x1="182" y1="115" x2="182" y2="131" stroke="#c25934" stroke-width="2"/>
+<text x="190" y="127" class="s" style="fill:#c25934">95B 4-bit ≈47.5 GB (44.2 GiB)</text>
+
+<!-- Right: Bandwidth -->
+<rect class="card" x="450" y="52" width="402" height="178" rx="12"/>
+<text x="468" y="78" class="t">Theoretical Memory Bandwidth (Decode Ceiling)</text>
+
+<text x="468" y="108">RTX 5090 (512-bit GDDR7)</text>
+<text x="834" y="108" class="r" style="font-weight:700">1,792 GB/s</text>
+<rect class="bg" x="468" y="115" width="366" height="16" rx="4"/>
+<rect class="b_gpu" x="468" y="115" width="366" height="16" rx="4"/>
+
+<text x="468" y="152">AMD 395 (LPDDR5X-8000)</text>
+<text x="834" y="152" class="r" style="font-weight:700">256 GB/s</text>
+<rect class="bg" x="468" y="159" width="366" height="16" rx="4"/>
+<rect class="b_amd" x="468" y="159" width="52" height="16" rx="4"/>
+
+<text x="468" y="196">Maix-V (7500 / 8533 max)</text>
+<text x="834" y="196" class="r" style="font-weight:700;fill:#0f5c4c">240 / 273 GB/s</text>
+<rect class="bg" x="468" y="203" width="366" height="16" rx="4"/>
+<rect class="b_npu" x="468" y="203" width="56" height="16" rx="4"/>
+
+<!-- Bottom 3 summary cards -->
+<rect class="card" x="28" y="248" width="260" height="98" rx="11"/>
+<text x="158" y="274" class="t c">AMD Ryzen AI Max+ 395</text>
+<text x="158" y="296" class="s c">126 platform TOPS · 55W TDP</text>
+<text x="158" y="318" class="s c">4-bit 100B+ (ctx-dep.); iGPU prefill</text>
+
+<rect class="card" x="310" y="248" width="260" height="98" rx="11"/>
+<text x="440" y="274" class="t c">NVIDIA RTX 5090</text>
+<text x="440" y="296" class="s c">3,352 AI TOPS (sparse) · 575W TGP</text>
+<text x="440" y="318" class="s c">Fast &lt;32 GB; PCIe spill drops steeply</text>
+
+<rect class="npu" x="592" y="248" width="260" height="98" rx="11"/>
+<text x="722" y="274" class="t c" style="fill:#0f5c4c">MaixStation (Maix-V)</text>
+<text x="722" y="296" class="s c">256 equiv TOPS · Multi-precision</text>
+<text x="722" y="318" class="s c">High RAM + low-bit / MoE / OCM reuse</text>
+
+<text x="440" y="372" class="s c">Published hardware specs only (TOPS and TDP/TGP scopes differ; not measured wall power or token/s).</text>
+</svg>

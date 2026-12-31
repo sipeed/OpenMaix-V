@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-110 0 1080 516" role="img" aria-labelledby="title desc">
+<title id="title">Maix-V (Neutron v7) Dual-Core Dataflow and Synchronization Overview</title>
+<desc id="desc">Off-chip LPDDR feeds data via DMA tasks to per-core Local OCM and compute units, while Shared OCM and SyncManager coordinate cross-core exchange and task dependencies. Two cores shown for illustration.</desc>
+<style>
+text{font:15px "DejaVu Sans","Liberation Sans",Arial,sans-serif;fill:#142e43;text-anchor:middle}
+.label{font-size:13.5px;fill:#425c72}.big{font-weight:700;font-size:18px}.light{fill:white;font-weight:600}
+.box{fill:white;stroke:#bccfda;stroke-width:1.5}.core{fill:#e3eff9;stroke:#83aeca;stroke-width:1.5}
+.path{fill:none;stroke:#157762;stroke-width:3}.sync{fill:none;stroke:#96551b;stroke-width:2.5;stroke-dasharray:6 4}
+</style>
+<rect x="-110" width="1080" height="516" rx="16" fill="#f5f8fa"/>
+<rect class="box" x="28" y="24" width="267" height="64" rx="9"/>
+<text x="161" y="51" class="big">CPU · Runtime</text><text x="161" y="74" class="label">Submit tasks, read results</text>
+<rect x="384" y="24" width="448" height="64" rx="9" fill="#193d59"/>
+<text x="608" y="51" class="light">Off-Chip LPDDR</text><text x="608" y="73" class="light">Inputs · Weights · Outputs</text>
+<path class="path" d="M295 56H384M608 88V123H240V168M608 123H620V168"/>
+<text x="133" y="132" class="label">Data Transfer</text>
+<rect class="core" x="48" y="168" width="330" height="158" rx="12"/>
+<rect class="core" x="482" y="168" width="330" height="158" rx="12"/>
+<text x="213" y="199" class="big">Core A</text><text x="647" y="199" class="big">Core B</text>
+<rect class="box" x="68" y="212" width="290" height="42" rx="6"/>
+<rect class="box" x="502" y="212" width="290" height="42" rx="6"/>
+<text x="213" y="239">Local OCM · Intra-core reuse</text><text x="647" y="239">Local OCM · Intra-core reuse</text>
+<text x="213" y="282">4 CONV · 4 TENG</text><text x="213" y="305">2 SDMA · 4 DAU</text>
+<text x="647" y="282">4 CONV · 4 TENG</text><text x="647" y="305">2 SDMA · 4 DAU</text>
+<path class="path" d="M158 326V354H702V326M430 354V375"/>
+<rect x="205" y="375" width="450" height="48" rx="8" fill="#116856"/>
+<text x="430" y="405" class="light">Shared OCM · Cross-core exchange</text>
+<path class="sync" d="M82 326V458H778V326"/>
+<rect x="267" y="438" width="326" height="40" rx="7" fill="#ffedd8"/>
+<text x="430" y="464">SyncManager · Task dependencies</text>
+<text x="430" y="500" class="label">Two cores shown for illustration. Solid = dataflow, dashed = sync; not physical wiring.</text>
+</svg>

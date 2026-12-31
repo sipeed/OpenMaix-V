@@ -1,0 +1,15 @@
+ADD mode=0 target=0 immediate=0
+ADD mode=0 target=1 immediate=20
+ADD mode=1 target=1 immediate=22
+STM reg=1 base=0 offset_words=4
+LDM reg=2 base=0 offset_words=4
+BRANCH_Z reg=2 offset=@zero
+MV reg=2 eu=5 address=12 mask=0xffffffff
+JUMP reg=0 offset=@joined
+zero: LDI eu=5 address=12 value=99
+joined: SYNC index=5 value=2
+SYNC wait=1 index=5 value=1
+WAIT
+NOP
+EXIT
+NOP

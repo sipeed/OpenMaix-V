@@ -1,0 +1,8 @@
+flag = 1
+value = 42
+for _ in range(4):
+    if flag:
+        value += 3
+    else:
+        value += 7
+    nop(16)

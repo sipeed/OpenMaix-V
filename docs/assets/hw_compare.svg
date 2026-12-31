@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" role="img" aria-labelledby="title desc">
+<title id="title">典型平台公开规格对比：AMD Ryzen AI Max+ 395、RTX 5090 与 Maix-V</title>
+<desc id="desc">用可视化条形图对比三类平台的内存容量上限、理论带宽与模型装载边界，直观解释容量与带宽如何决定实际大模型表现。</desc>
+<style>
+text{font:13px "Noto Sans CJK SC","Microsoft Yahei",sans-serif;fill:#142e43}
+.c{text-anchor:middle}.r{text-anchor:end}
+.h{font-weight:700;font-size:16px;text-anchor:middle}.t{font-weight:700;font-size:14px}.s{font-size:11.5px;fill:#425c72}
+.card{fill:#ffffff;stroke:#bccfda;stroke-width:1.5}.npu{fill:#e8f5f1;stroke:#157762;stroke-width:2}
+.bg{fill:#e6eef4}.b_amd{fill:#5a7d9a}.b_gpu{fill:#193d59}.b_npu{fill:#116856}.b_warn{fill:#c25934}
+</style>
+<rect width="880" height="390" rx="16" fill="#f5f8fa"/>
+<text x="440" y="32" class="h">典型平台对比：内存容量决定“装不装得下”，带宽与算力决定“跑得多快”</text>
+
+<!-- Left: Capacity comparison -->
+<rect class="card" x="28" y="52" width="402" height="178" rx="12"/>
+<text x="46" y="78" class="t">内存 / 显存容量上限（决定模型规模上限）</text>
+
+<text x="46" y="108">RTX 5090（独立 GDDR7）</text>
+<text x="412" y="108" class="r" style="font-weight:700;fill:#c25934">32 GB</text>
+<rect class="bg" x="46" y="115" width="366" height="16" rx="4"/>
+<rect class="b_warn" x="46" y="115" width="91" height="16" rx="4"/>
+
+<text x="46" y="152">AMD Ryzen AI Max+ 395</text>
+<text x="412" y="152" class="r" style="font-weight:700">最高 128 GB</text>
+<rect class="bg" x="46" y="159" width="366" height="16" rx="4"/>
+<rect class="b_amd" x="46" y="159" width="366" height="16" rx="4"/>
+
+<text x="46" y="196">MaixStation（Maix-V）</text>
+<text x="412" y="196" class="r" style="font-weight:700;fill:#0f5c4c">最高 128 GB</text>
+<rect class="bg" x="46" y="203" width="366" height="16" rx="4"/>
+<rect class="b_npu" x="46" y="203" width="366" height="16" rx="4"/>
+
+<!-- 95B 4-bit marker inside first bar track (~47.5 GB) -->
+<line x1="182" y1="115" x2="182" y2="131" stroke="#c25934" stroke-width="2"/>
+<text x="190" y="127" class="s" style="fill:#c25934">95B 4-bit ≈47.5 GB (44.2 GiB)</text>
+
+<!-- Right: Bandwidth comparison -->
+<rect class="card" x="450" y="52" width="402" height="178" rx="12"/>
+<text x="468" y="78" class="t">理论内存带宽（决定单序列 Decode 搬运上限）</text>
+
+<text x="468" y="108">RTX 5090（512-bit GDDR7）</text>
+<text x="834" y="108" class="r" style="font-weight:700">1,792 GB/s</text>
+<rect class="bg" x="468" y="115" width="366" height="16" rx="4"/>
+<rect class="b_gpu" x="468" y="115" width="366" height="16" rx="4"/>
+
+<text x="468" y="152">AMD 395（LPDDR5X-8000）</text>
+<text x="834" y="152" class="r" style="font-weight:700">256 GB/s</text>
+<rect class="bg" x="468" y="159" width="366" height="16" rx="4"/>
+<rect class="b_amd" x="468" y="159" width="52" height="16" rx="4"/>
+
+<text x="468" y="196">Maix-V（7500 / 8533 上限）</text>
+<text x="834" y="196" class="r" style="font-weight:700;fill:#0f5c4c">240 / 273 GB/s</text>
+<rect class="bg" x="468" y="203" width="366" height="16" rx="4"/>
+<rect class="b_npu" x="468" y="203" width="56" height="16" rx="4"/>
+
+<!-- Bottom 3 summary cards -->
+<rect class="card" x="28" y="248" width="260" height="98" rx="11"/>
+<text x="158" y="274" class="t c">AMD Ryzen AI Max+ 395</text>
+<text x="158" y="296" class="s c">126 平台 TOPS · TDP 55W（45–120W）</text>
+<text x="158" y="318" class="s c">128 GB 装得下大模型，长预填受核显约束</text>
+
+<rect class="card" x="310" y="248" width="260" height="98" rx="11"/>
+<text x="440" y="274" class="t c">NVIDIA RTX 5090</text>
+<text x="440" y="296" class="s c">3,352 AI TOPS（稀疏）· TGP 575W</text>
+<text x="440" y="318" class="s c">32 GB 内极快；超显存跨 PCIe 断崖掉速</text>
+
+<rect class="npu" x="592" y="248" width="260" height="98" rx="11"/>
+<text x="722" y="274" class="t c" style="fill:#0f5c4c">MaixStation（Maix-V）</text>
+<text x="722" y="296" class="s c">256 等效 TOPS · 多精度 · 紧凑形态</text>
+<text x="722" y="318" class="s c">大内存本地驻留，靠量化/MoE/OCM 提速</text>
+
+<text x="440" y="372" class="s c">数据均为公开硬件规格（TOPS 与 TDP/TGP 统计口径各异，不可直接相除换算实测词速）。</text>
+</svg>

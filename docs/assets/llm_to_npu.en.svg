@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 476" role="img" aria-labelledby="title desc">
+<title id="title">From LLM Workload Structure to CPU, GPU, and Maix-V NPU Execution</title>
+<desc id="desc">Top row shows an LLM layer and Prefill vs Decode regimes; bottom row compares CPU, GPU, and Maix-V NPU execution and memory scheduling.</desc>
+<style>
+text{font:13.5px "DejaVu Sans","Liberation Sans",Arial,sans-serif;fill:#142e43;text-anchor:middle}
+.title{font-weight:700;font-size:16px}.sub{font-size:12px;fill:#425c72}.light{fill:#ffffff;font-weight:600;font-size:14px}.lightsub{font-size:12px;fill:#dcebf5}
+.card{fill:#ffffff;stroke:#bccfda;stroke-width:1.5}.accent{fill:#e3eff9;stroke:#83aeca;stroke-width:1.5}
+.prefill{fill:#193d59}.decode{fill:#116856}.npu{fill:#e8f5f1;stroke:#157762;stroke-width:2}
+.arrow{fill:none;stroke:#157762;stroke-width:2.5}
+</style>
+<rect width="880" height="476" rx="16" fill="#f5f8fa"/>
+<text x="440" y="34" class="title">1. LLM Layer Structure &amp; Two Workload Regimes</text>
+
+<rect class="card" x="28" y="50" width="166" height="54" rx="8"/>
+<text x="111" y="73" class="title" style="font-size:14px">RMSNorm</text>
+<text x="111" y="93" class="sub">Per-row normalization</text>
+
+<rect class="card" x="224" y="50" width="194" height="54" rx="8"/>
+<text x="321" y="73" class="title" style="font-size:14px">Q / K / V Projections</text>
+<text x="321" y="93" class="sub">Matrix multiply (GEMM/GEMV)</text>
+
+<rect class="card" x="448" y="50" width="204" height="54" rx="8"/>
+<text x="550" y="73" class="title" style="font-size:14px">Causal Attention + KV</text>
+<text x="550" y="93" class="sub">Context cache read/write</text>
+
+<rect class="card" x="682" y="50" width="170" height="54" rx="8"/>
+<text x="767" y="73" class="title" style="font-size:14px">Output Proj / FFN</text>
+<text x="767" y="93" class="sub">MatMul + residual add</text>
+
+<path class="arrow" d="M194 77H224M418 77H448M652 77H682"/>
+
+<rect class="prefill" x="28" y="122" width="402" height="68" rx="10"/>
+<text x="229" y="148" class="light">Prefill: Multi-Token Parallel Pass</text>
+<text x="229" y="172" class="lightsub">High weight reuse · Longer prefills lean compute-bound</text>
+
+<rect class="decode" x="450" y="122" width="402" height="68" rx="10"/>
+<text x="651" y="148" class="light">Decode: Small-Batch Token Generation</text>
+<text x="651" y="172" class="lightsub">Often bounded by active weight &amp; KV memory bandwidth</text>
+
+<text x="440" y="226" class="title">2. How Three Hardware Classes Accelerate LLMs</text>
+
+<rect class="card" x="28" y="244" width="260" height="186" rx="12"/>
+<text x="158" y="274" class="title">CPU</text>
+<text x="158" y="295" class="sub">Scalar / SIMD · Strong control flow</text>
+<line x1="52" y1="309" x2="264" y2="309" stroke="#dce7ef"/>
+<text x="158" y="335">Transparent multi-level caches</text>
+<text x="158" y="361">Host control, tokenization, sampling</text>
+<text x="158" y="387">Limited GEMM &amp; RAM bandwidth</text>
+<text x="158" y="413" class="sub">Orchestrates accelerator work</text>
+
+<rect class="accent" x="310" y="244" width="260" height="186" rx="12"/>
+<text x="440" y="274" class="title">GPU</text>
+<text x="440" y="295" class="sub">Massive threads + Tensor Cores</text>
+<line x1="334" y1="309" x2="546" y2="309" stroke="#b6d0e3"/>
+<text x="440" y="335">Dynamic threads + shared memory</text>
+<text x="440" y="361">High-throughput training &amp; serving</text>
+<text x="440" y="387">Higher power &amp; large-VRAM cost</text>
+<text x="440" y="413" class="sub">Mature parallel ecosystem</text>
+
+<rect class="npu" x="592" y="244" width="260" height="186" rx="12"/>
+<text x="722" y="274" class="title" style="fill:#0f5c4c">Maix-V NPU (Neutron v7)</text>
+<text x="722" y="295" class="sub">4-Core Heterogeneous + OCM</text>
+<line x1="616" y1="309" x2="828" y2="309" stroke="#9fd0c3"/>
+<text x="722" y="335">Static task graph &amp; explicit sync</text>
+<text x="722" y="361">Up to 128 GB · Multi-precision</text>
+<text x="722" y="387">Key: layout, reuse &amp; DMA overlap</text>
+<text x="722" y="413" class="sub">Compact high-RAM local inference</text>
+
+<text x="440" y="458" class="sub">Conceptual overview, not measured board throughput; see docs/level0.en.md for architecture details.</text>
+</svg>

@@ -1,0 +1,8 @@
+{"traceEvents":[
+  {"ph":"M","name":"demo"},
+  {"ph":"X","ts":0,"dur":3,"args":{"cname":"ld:param"}},
+  {"ph":"X","ts":3,"dur":5,"args":{}},
+  {"ph":"X","ts":5,"dur":4,"args":{"cname":"st:ddr_swap"}},
+  {"ph":"X","ts":9,"dur":2,"args":{"cname":"ld:ddr_swap"}},
+  {"ph":"X","ts":12,"dur":3,"args":{"cname":"st:output"}}
+]}

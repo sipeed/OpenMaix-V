@@ -1,0 +1,19 @@
+setup_us 4733039.4
+round 0 slot 0 schedule 37 calls 2368 checked 655360 elapsed_us 679461.3 sync_us 419711.9
+round 0 slot 1 schedule 29 calls 1856 checked 655360 elapsed_us 577999.5 sync_us 352292.9
+round 0 slot 2 schedule 27 calls 1728 checked 655360 elapsed_us 545543.2 sync_us 332766.9
+round 1 slot 0 schedule 29 calls 1856 checked 655360 elapsed_us 573965.5 sync_us 347126.4
+round 1 slot 1 schedule 27 calls 1728 checked 655360 elapsed_us 545164.8 sync_us 334270.7
+round 1 slot 2 schedule 37 calls 2368 checked 655360 elapsed_us 689871.7 sync_us 420954.0
+round 2 slot 0 schedule 27 calls 1728 checked 655360 elapsed_us 533973.6 sync_us 320976.2
+round 2 slot 1 schedule 37 calls 2368 checked 655360 elapsed_us 690922.0 sync_us 431905.3
+round 2 slot 2 schedule 29 calls 1856 checked 655360 elapsed_us 572759.5 sync_us 343533.7
+round 3 slot 0 schedule 27 calls 1728 checked 655360 elapsed_us 530722.2 sync_us 327925.2
+round 3 slot 1 schedule 29 calls 1856 checked 655360 elapsed_us 574173.7 sync_us 345929.4
+round 3 slot 2 schedule 37 calls 2368 checked 655360 elapsed_us 663139.4 sync_us 410985.4
+round 4 slot 0 schedule 29 calls 1856 checked 655360 elapsed_us 573982.3 sync_us 349113.2
+round 4 slot 1 schedule 37 calls 2368 checked 655360 elapsed_us 656904.5 sync_us 407448.8
+round 4 slot 2 schedule 27 calls 1728 checked 655360 elapsed_us 530790.0 sync_us 326057.8
+round 5 slot 0 schedule 37 calls 2368 checked 655360 elapsed_us 636796.5 sync_us 398523.9
+round 5 slot 1 schedule 27 calls 1728 checked 655360 elapsed_us 537819.0 sync_us 324856.8
+round 5 slot 2 schedule 29 calls 1856 checked 655360 elapsed_us 553952.5 sync_us 337833.1

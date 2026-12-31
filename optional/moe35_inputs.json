@@ -1,0 +1,44 @@
+{
+  "experts.gate_up_proj": {
+    "shard": 6,
+    "start": 696,
+    "stop": 1073742520,
+    "sha256": "2406a5060b43bd66333a2dd34419137acfa72e10c970489bc485c2caf459b9b8"
+  },
+  "experts.down_proj": {
+    "shard": 12,
+    "start": 1336,
+    "stop": 536872248,
+    "sha256": "e41af71477e2941223d548725fb64b922900c826fd4b90934fd2a41327647fad"
+  },
+  "gate.weight": {
+    "shard": 14,
+    "start": 540120,
+    "stop": 1588696,
+    "sha256": "d55bd73f2cfdb0bd87a2228e6b1894757b9ca3a6fdd6ecac7418cb2a829fbac3"
+  },
+  "shared_expert.down_proj.weight": {
+    "shard": 14,
+    "start": 1588696,
+    "stop": 3685848,
+    "sha256": "4f01a787f647508aef5840ed2d18c83d648c9016bc3dd35b4acfec8a1bfd0ec6"
+  },
+  "shared_expert.gate_proj.weight": {
+    "shard": 14,
+    "start": 3685848,
+    "stop": 5783000,
+    "sha256": "4210d0ff5878122d56077ded310dd092945c57b2de38d42e0588c01db15517c0"
+  },
+  "shared_expert.up_proj.weight": {
+    "shard": 14,
+    "start": 5783000,
+    "stop": 7880152,
+    "sha256": "705ada034585ee5f3ebdd32d11943483a537405d97d6f11311c694f410b13b04"
+  },
+  "shared_expert_gate.weight": {
+    "shard": 14,
+    "start": 7880152,
+    "stop": 7884248,
+    "sha256": "c85c48dc1c18df12b7e8e2ab8204e00d031379f9fe840eb2b8bce128375e6ace"
+  }
+}

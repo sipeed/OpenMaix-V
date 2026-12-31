@@ -1,0 +1,49 @@
+init_us 8518960.9
+position 0 calls 1944 us 22436657.9 predicted -1
+position 1 calls 1944 us 22429819.1 predicted -1
+position 2 calls 1944 us 22136534.5 predicted -1
+position 3 calls 1944 us 22225111.6 predicted -1
+position 4 calls 1944 us 22201754.4 predicted -1
+position 5 calls 1944 us 22327555.0 predicted -1
+position 6 calls 1944 us 23167834.4 predicted -1
+position 7 calls 1944 us 22339972.4 predicted -1
+position 8 calls 1944 us 22033141.9 predicted -1
+position 9 calls 1944 us 22427240.0 predicted -1
+position 10 calls 1944 us 22202359.3 predicted -1
+position 11 calls 1944 us 22151875.6 predicted -1
+position 12 calls 1944 us 22216067.8 predicted -1
+position 13 calls 1944 us 22392668.1 predicted -1
+position 14 calls 1944 us 22700942.0 predicted -1
+position 15 calls 1944 us 22419680.1 predicted -1
+position 16 calls 1944 us 22161840.3 predicted -1
+position 17 calls 1944 us 22171675.2 predicted -1
+position 18 calls 1944 us 22373356.3 predicted -1
+position 19 calls 1944 us 22208003.2 predicted -1
+position 20 calls 1944 us 22029769.2 predicted -1
+position 21 calls 1944 us 22536343.2 predicted -1
+position 22 calls 1944 us 22556141.2 predicted -1
+position 23 calls 2020 us 23733949.8 predicted 785
+position 24 calls 2020 us 23680749.4 predicted 6722
+position 25 calls 2020 us 23793573.7 predicted 315
+position 26 calls 2020 us 23949300.3 predicted 9625
+position 27 calls 2020 us 23950817.0 predicted 374
+position 28 calls 2020 us 24045679.3 predicted 12095
+position 29 calls 2020 us 23196750.7 predicted 13
+position 30 calls 2020 us 23952479.2 predicted 151645
+verified_bytes 16289792
+projection_flushes 24036 bytes 209915904
+add 2232 sync_us 2304272.0
+gate1536 1116 sync_us 1353321.8
+gate4096 2232 sync_us 5174448.0
+headrot 11160 sync_us 23958277.0
+linear2560 8 sync_us 38953.9
+linear2560x2 2232 sync_us 22459291.3
+linear2560x3 2232 sync_us 32897456.0
+linear2560x4 11752 sync_us 225387818.1
+linear4096 0 sync_us 0.0
+linear4096x2 1116 sync_us 17755416.7
+linear4096x3 1116 sync_us 26891531.5
+linear9728 5580 sync_us 104078170.7
+rms 2240 sync_us 3615383.3
+score128 8928 sync_us 108208968.6
+value128 8928 sync_us 127963212.6

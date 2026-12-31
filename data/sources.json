@@ -1,0 +1,10 @@
+{
+  "linear.shape": "examples/linear.json",
+  "linear.layout": "examples/wrong_layout.json",
+  "norm.rms": "examples/rmsnorm.json",
+  "attention.causal": "examples/attention.json",
+  "schedule.overlap": "examples/two_slots.json",
+  "schedule.hazard": "examples/overwrite_hazard.json",
+  "compiler.control": "tests/test_controlc.py",
+  "sim.flow": "tests/test_flow.py"
+}

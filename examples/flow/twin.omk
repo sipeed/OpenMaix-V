@@ -1,0 +1,30 @@
+# Two query heads read a single cache group with shared coefficients.
+input Q f32 8
+input R f32 8
+input K f32 64
+input V f32 64
+input Factor f32 8
+input Mask f32 8
+input Pad f32 8
+input Table u8 1728
+rowmul KQ K Q
+rowsum Scores KQ
+fma Bits Scores Factor Mask
+exp2 Numerator Bits Table
+sum Z Numerator
+add Safe Z Pad
+recip Inv Safe
+scale Probability Numerator Inv
+rowmul Weighted V Probability
+rowsum Y Weighted
+rowmul KR K R
+rowsum Scores2 KR
+fma Bits2 Scores2 Factor Mask
+exp2 Numerator2 Bits2 Table
+sum Z2 Numerator2
+add Safe2 Z2 Pad
+recip Inv2 Safe2
+scale Probability2 Numerator2 Inv2
+rowmul Weighted2 V Probability2
+rowsum Y2 Weighted2
+return Scores Probability Y Scores2 Probability2 Y2

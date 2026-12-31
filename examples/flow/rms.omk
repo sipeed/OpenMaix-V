@@ -1,0 +1,12 @@
+# X and gain are 1-D. Factor = eight copies of 1/N, epsilon = eight positive values.
+input X f32 $N
+input Gain f32 $N
+input Factor f32 8
+input Epsilon f32 8
+squares S X
+fma Variance S Factor Epsilon
+sqrt Root Variance
+recip Inverse Root
+scale Normal X Inverse
+mul Y Normal Gain
+return Y

@@ -1,0 +1,73 @@
+{
+  "synthetic": true,
+  "model_weights": false,
+  "board_calls_per_graph": 1,
+  "cases": [
+    {
+      "case": "act1",
+      "input_bytes": 5824,
+      "verified_bytes": 2048,
+      "single_sync_us": 367.75,
+      "sha256": {
+        "X.bin": "6150920467f879e51bf4271dd76e554bafedba5a4d6b2f08471b56053ae9ace7",
+        "model.axmodel": "69e56a6519e96f757e231cd983a6ffcd7aa4c202433db0dc7431313ba847ef56",
+        "want_Y.bin": "2165b4cd0944a9bb90e1ccaa5d166b8247e0638d70fc20174d6b1a5d02ef1e73"
+      }
+    },
+    {
+      "case": "act4",
+      "input_bytes": 23296,
+      "verified_bytes": 8192,
+      "single_sync_us": 361.292,
+      "sha256": {
+        "X.bin": "561f17a9268860cd8a82342ef7943da648daaa1245154565055df92585ea0999",
+        "model.axmodel": "f4297dda958ab3258758408f4f2ba8828258c04fbc75471cd3bff0ff832d50e4",
+        "want_Y.bin": "77078d148d72700c6f8238887ed3588b6149c66aecf89590d978f44b50b1e5e6"
+      }
+    },
+    {
+      "case": "4x2",
+      "input_bytes": 1200128,
+      "verified_bytes": 4096,
+      "single_sync_us": 448.5,
+      "sha256": {
+        "X.bin": "f12843798dc3e027763779ac0f6e86714b69b85615e59f148184d8a0e009b3d6",
+        "model.axmodel": "c1c434190b5bd446524eabbfd4bb77d5ee4e62124a2bae2fc7ebfedde344347b",
+        "want_Y.bin": "60982820713afb7e7cdc5e01d6c0e816e32d562b856678299e026c94a275e186"
+      }
+    },
+    {
+      "case": "4x4",
+      "input_bytes": 2396160,
+      "verified_bytes": 8192,
+      "single_sync_us": 419.917,
+      "sha256": {
+        "X.bin": "66f67984d2d19dbf20915e5868d1c87b260c5f716930e721d67cec88a92b6feb",
+        "model.axmodel": "695233d285d2b1cf1e265f5b82cbd2a5f2765de365f12db04d2d66150f4aa2f8",
+        "want_Y.bin": "db0f06cd8a8b208b156dec39940dd180486b7370aa4aa0cbf0847e3db2f93554"
+      }
+    },
+    {
+      "case": "down1",
+      "input_bytes": 599040,
+      "verified_bytes": 8192,
+      "single_sync_us": 418.417,
+      "sha256": {
+        "X.bin": "5a5dc76a67a02217f10066e922e71b5d9143a5243b7e0fb1b7a106b197eff484",
+        "model.axmodel": "5097bbb1c1747e078b17996ee0240a064b536f506f5d03265a7c1cbd00bfce57",
+        "want_Y.bin": "b9bc0b79ef5691e8e3fa9d5fcae56fbc96243bc9a0a6ddddae2bf09db09aa802"
+      }
+    },
+    {
+      "case": "down4",
+      "input_bytes": 2396160,
+      "verified_bytes": 32768,
+      "single_sync_us": 443.959,
+      "sha256": {
+        "X.bin": "739df1babe285cb52a818f4e7a15bbb710d9edce4c7b6ab4cf3d033192f37d82",
+        "model.axmodel": "8110839157bae8d5e38341aa9d797a670e057a69fd09a6ece5fa25183761808c",
+        "want_Y.bin": "dbf5e85aac8cf6da64a3f77dfadebfdfe477652e1fc0df679ec7bda53f4b9f55"
+      }
+    }
+  ]
+}

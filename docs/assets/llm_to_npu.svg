@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 476" role="img" aria-labelledby="title desc">
+<title id="title">从 LLM 计算结构到 CPU、GPU 与 Maix-V NPU 加速路径</title>
+<desc id="desc">上半部分展示 LLM 单层计算与较长预填偏向计算受限、单序列解码常受访存带宽制约两种特征；下半部分对比 CPU、GPU 与 Maix-V NPU 的执行与内存调度特点。</desc>
+<style>
+text{font:14px "Noto Sans CJK SC","Microsoft Yahei",sans-serif;fill:#142e43;text-anchor:middle}
+.title{font-weight:700;font-size:17px}.sub{font-size:12.5px;fill:#425c72}.light{fill:#ffffff;font-weight:600;font-size:14.5px}.lightsub{font-size:12.5px;fill:#dcebf5}
+.card{fill:#ffffff;stroke:#bccfda;stroke-width:1.5}.accent{fill:#e3eff9;stroke:#83aeca;stroke-width:1.5}
+.prefill{fill:#193d59}.decode{fill:#116856}.npu{fill:#e8f5f1;stroke:#157762;stroke-width:2}
+.arrow{fill:none;stroke:#157762;stroke-width:2.5}
+</style>
+<rect width="880" height="476" rx="16" fill="#f5f8fa"/>
+<text x="440" y="34" class="title">1. LLM 推理结构与两类典型负载特征</text>
+
+<rect class="card" x="28" y="50" width="166" height="54" rx="8"/>
+<text x="111" y="73" class="title" style="font-size:14.5px">RMSNorm</text>
+<text x="111" y="93" class="sub">逐行归一化</text>
+
+<rect class="card" x="224" y="50" width="194" height="54" rx="8"/>
+<text x="321" y="73" class="title" style="font-size:14.5px">Q / K / V 线性投影</text>
+<text x="321" y="93" class="sub">矩阵乘 (GEMM / GEMV)</text>
+
+<rect class="card" x="448" y="50" width="204" height="54" rx="8"/>
+<text x="550" y="73" class="title" style="font-size:14.5px">因果注意力 + KV Cache</text>
+<text x="550" y="93" class="sub">历史上下文读写与加权</text>
+
+<rect class="card" x="682" y="50" width="170" height="54" rx="8"/>
+<text x="767" y="73" class="title" style="font-size:14.5px">输出投影 / FFN</text>
+<text x="767" y="93" class="sub">矩阵乘 + 残差相加</text>
+
+<path class="arrow" d="M194 77H224M418 77H448M652 77H682"/>
+
+<rect class="prefill" x="28" y="122" width="402" height="68" rx="10"/>
+<text x="229" y="148" class="light">Prefill（预填）：多词元并行处理</text>
+<text x="229" y="172" class="lightsub">权重复用高 · 较长预填常偏向计算受限</text>
+
+<rect class="decode" x="450" y="122" width="402" height="68" rx="10"/>
+<text x="651" y="148" class="light">Decode（解码）：单序列小批生成</text>
+<text x="651" y="172" class="lightsub">常受所用权重与有效 KV 的访存带宽制约</text>
+
+<text x="440" y="226" class="title">2. 三类硬件加速特点（从通用核心到专用片上数据流）</text>
+
+<rect class="card" x="28" y="244" width="260" height="186" rx="12"/>
+<text x="158" y="274" class="title">CPU</text>
+<text x="158" y="295" class="sub">通用标量 / SIMD · 强控制流</text>
+<line x1="52" y1="309" x2="264" y2="309" stroke="#dce7ef"/>
+<text x="158" y="335">多级缓存透明管理</text>
+<text x="158" y="361">擅长宿主调度、分词、采样</text>
+<text x="158" y="387">大矩阵吞吐与带宽通常有限</text>
+<text x="158" y="413" class="sub">常作为加速器的宿主控制端</text>
+
+<rect class="accent" x="310" y="244" width="260" height="186" rx="12"/>
+<text x="440" y="274" class="title">GPU</text>
+<text x="440" y="295" class="sub">大规模并行线程 + 张量核心</text>
+<line x1="334" y1="309" x2="546" y2="309" stroke="#b6d0e3"/>
+<text x="440" y="335">动态线程切换 + 显式共享内存</text>
+<text x="440" y="361">擅长高吞吐训练与并发服务</text>
+<text x="440" y="387">大显存与高功耗部署成本高</text>
+<text x="440" y="413" class="sub">通用并行生态成熟</text>
+
+<rect class="npu" x="592" y="244" width="260" height="186" rx="12"/>
+<text x="722" y="274" class="title" style="fill:#0f5c4c">Maix-V NPU（Neutron v7）</text>
+<text x="722" y="295" class="sub">4 核异构单元 + 显式 OCM</text>
+<line x1="616" y1="309" x2="828" y2="309" stroke="#9fd0c3"/>
+<text x="722" y="335">编译期静态拆图与显式同步</text>
+<text x="722" y="361">最高 128 GB · 支持多精度</text>
+<text x="722" y="387">关键在布局、复用与搬算重叠</text>
+<text x="722" y="413" class="sub">面向端侧 / 桌面大内存推理</text>
+
+<text x="440" y="458" class="sub">概念对比示意，不代表具体板卡实测速度；架构与切分见 docs/level0.md。</text>
+</svg>

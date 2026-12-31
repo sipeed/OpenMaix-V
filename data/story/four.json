@@ -1,0 +1,96 @@
+{
+  "nv": {
+    "scales": 16288,
+    "min_code": 53,
+    "max_code": 102,
+    "runs": {
+      "1": {
+        "count": 512,
+        "same": 439,
+        "first_mismatch": 28,
+        "min_cos": 0.8854566109783331,
+        "mean_cos": 0.9941834491493241,
+        "mean_kl": 0.09200748309458134,
+        "greedy_target_ppl": 1.8104172877638267,
+        "free_first": 28
+      },
+      "291": {
+        "count": 511,
+        "same": 440,
+        "first_mismatch": 7,
+        "min_cos": 0.873853138538369,
+        "mean_cos": 0.9943006165427283,
+        "mean_kl": 0.10127585384851952,
+        "greedy_target_ppl": 1.8916050582901358,
+        "free_first": 7
+      },
+      "338": {
+        "count": 511,
+        "same": 424,
+        "first_mismatch": 3,
+        "min_cos": 0.8771658589483986,
+        "mean_cos": 0.9952163107325328,
+        "mean_kl": 0.09148988471839824,
+        "greedy_target_ppl": 1.9327346580698654,
+        "free_first": 3
+      },
+      "385": {
+        "count": 511,
+        "same": 436,
+        "first_mismatch": 6,
+        "min_cos": 0.8869339098233651,
+        "mean_cos": 0.994008637804441,
+        "mean_kl": 0.09412706699095831,
+        "greedy_target_ppl": 1.8463025538723663,
+        "free_first": 6
+      }
+    }
+  },
+  "mx": {
+    "scales": 8304,
+    "min_code": 64,
+    "max_code": 104,
+    "runs": {
+      "1": {
+        "count": 512,
+        "same": 420,
+        "first_mismatch": 20,
+        "min_cos": 0.498046250294712,
+        "mean_cos": 0.9888320062634987,
+        "mean_kl": 0.1486016223722088,
+        "greedy_target_ppl": 2.041555347725602,
+        "free_first": 20
+      },
+      "291": {
+        "count": 511,
+        "same": 421,
+        "first_mismatch": 2,
+        "min_cos": 0.6451917971989596,
+        "mean_cos": 0.9888174617129305,
+        "mean_kl": 0.20895270776739056,
+        "greedy_target_ppl": 2.113235237555471,
+        "free_first": 2
+      },
+      "338": {
+        "count": 511,
+        "same": 386,
+        "first_mismatch": 2,
+        "min_cos": 0.6788474343009104,
+        "mean_cos": 0.9914612179558996,
+        "mean_kl": 0.15680350586247677,
+        "greedy_target_ppl": 2.1975597660035473,
+        "free_first": 2
+      },
+      "385": {
+        "count": 511,
+        "same": 409,
+        "first_mismatch": 5,
+        "min_cos": 0.6184861492951392,
+        "mean_cos": 0.9896193917210125,
+        "mean_kl": 0.17721235101260085,
+        "greedy_target_ppl": 2.0786466720754055,
+        "free_first": 5
+      }
+    }
+  }
+}

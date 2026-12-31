@@ -1,0 +1,21 @@
+# One attention head of 128 values: RMS normalisation with a shared gain, then rotation in pairs (i, i+64).
+# Factor = eight copies of 1/128, Epsilon = eight copies of the model's epsilon.
+# Cos holds the 64 cosines twice. Sin holds minus the 64 sines, then plus the 64 sines.
+# G1 and G2 are the same values written one after the other, so that Swap (second half, first half) is a plain window.
+input X f32 128
+input Gain f32 128
+input Factor f32 8
+input Epsilon f32 8
+input Cos f32 128
+input Sin f32 128
+squares S X
+fma Variance S Factor Epsilon
+sqrt Root Variance
+recip Inverse Root
+scale Normal X Inverse
+mul G1 Normal Gain
+mul G2 Normal Gain
+view Swap 64 128 G1 G2
+mul First G1 Cos
+fma Y Swap Sin First
+return G1 Y

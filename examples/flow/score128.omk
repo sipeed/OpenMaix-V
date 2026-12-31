@@ -1,0 +1,8 @@
+# K is [128 positions,128 dimensions]. Invalid rows use zero keys.
+input Q bf16 128
+input K bf16 16384
+input P f32 256
+input Factor f32 128
+project Scores Q K P
+mul Bits Scores Factor
+return Bits

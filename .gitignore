@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.o
+*.a
+.DS_Store
+client/run_op
+client/gen
+client/npu_serve
+client/check_once
+client/maix_sim

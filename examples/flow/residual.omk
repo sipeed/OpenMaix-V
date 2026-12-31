@@ -1,0 +1,8 @@
+input A bf16 64
+input W bf16 8192
+input P f32 256
+input B f32 128
+project H A W P
+add Y H B
+squares S Y
+return Y S

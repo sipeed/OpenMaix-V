@@ -1,0 +1,62 @@
+[
+  {
+    "id": "read0",
+    "lane": "copy",
+    "duration": 3,
+    "after": [],
+    "writes": [
+      "A"
+    ]
+  },
+  {
+    "id": "compute0",
+    "lane": "math",
+    "duration": 5,
+    "after": [
+      "read0"
+    ],
+    "reads": [
+      "A"
+    ]
+  },
+  {
+    "id": "read1",
+    "lane": "copy",
+    "duration": 3,
+    "after": [],
+    "writes": [
+      "B"
+    ]
+  },
+  {
+    "id": "compute1",
+    "lane": "math",
+    "duration": 5,
+    "after": [
+      "read1"
+    ],
+    "reads": [
+      "B"
+    ]
+  },
+  {
+    "id": "read2",
+    "lane": "copy",
+    "duration": 3,
+    "after": [],
+    "writes": [
+      "A"
+    ]
+  },
+  {
+    "id": "compute2",
+    "lane": "math",
+    "duration": 5,
+    "after": [
+      "read2"
+    ],
+    "reads": [
+      "A"
+    ]
+  }
+]

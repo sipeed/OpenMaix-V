@@ -1,0 +1,7 @@
+input A f32 $N
+input B f32 $N
+input C f32 $N
+fma H A B C
+sqrt R H
+recip Y R
+return H Y

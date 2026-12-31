@@ -1,0 +1,622 @@
+{
+  "host_only": true,
+  "weights": "E2M1_G16_E4M3FN",
+  "threads": 4,
+  "cases": {
+    "one": {
+      "tokens": 1,
+      "distinct": 9,
+      "samples": [
+        {
+          "mode": "grouped",
+          "round": 1,
+          "dispatches": 9,
+          "ns": {
+            "route": 317884,
+            "dispatch": 325429,
+            "gate_up": 52009217,
+            "activation": 4984939,
+            "down": 34287756,
+            "merge": 39970,
+            "overhead": 14339
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 1,
+          "dispatches": 9,
+          "ns": {
+            "route": 270143,
+            "dispatch": 305003,
+            "gate_up": 50617515,
+            "activation": 5202800,
+            "down": 38194835,
+            "merge": 55252,
+            "overhead": 13817
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 2,
+          "dispatches": 9,
+          "ns": {
+            "route": 343074,
+            "dispatch": 282230,
+            "gate_up": 49899563,
+            "activation": 5061553,
+            "down": 35164359,
+            "merge": 70160,
+            "overhead": 13618
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 2,
+          "dispatches": 9,
+          "ns": {
+            "route": 478060,
+            "dispatch": 312547,
+            "gate_up": 50331092,
+            "activation": 5038318,
+            "down": 34923523,
+            "merge": 43594,
+            "overhead": 12795
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 3,
+          "dispatches": 9,
+          "ns": {
+            "route": 401500,
+            "dispatch": 314721,
+            "gate_up": 49462557,
+            "activation": 5397007,
+            "down": 34600832,
+            "merge": 41701,
+            "overhead": 13373
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 3,
+          "dispatches": 9,
+          "ns": {
+            "route": 345354,
+            "dispatch": 245850,
+            "gate_up": 50011064,
+            "activation": 5037101,
+            "down": 35759279,
+            "merge": 43167,
+            "overhead": 12323
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 4,
+          "dispatches": 9,
+          "ns": {
+            "route": 428175,
+            "dispatch": 310252,
+            "gate_up": 55832943,
+            "activation": 5267257,
+            "down": 34709814,
+            "merge": 55783,
+            "overhead": 14815
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 4,
+          "dispatches": 9,
+          "ns": {
+            "route": 667109,
+            "dispatch": 307688,
+            "gate_up": 50397227,
+            "activation": 5623281,
+            "down": 36755637,
+            "merge": 56064,
+            "overhead": 14034
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 5,
+          "dispatches": 9,
+          "ns": {
+            "route": 375521,
+            "dispatch": 286841,
+            "gate_up": 53739249,
+            "activation": 5407236,
+            "down": 34990387,
+            "merge": 59387,
+            "overhead": 14202
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 5,
+          "dispatches": 9,
+          "ns": {
+            "route": 358416,
+            "dispatch": 258907,
+            "gate_up": 51486316,
+            "activation": 5481992,
+            "down": 34443218,
+            "merge": 58518,
+            "overhead": 12727
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 6,
+          "dispatches": 9,
+          "ns": {
+            "route": 361766,
+            "dispatch": 364602,
+            "gate_up": 51156783,
+            "activation": 5163078,
+            "down": 34988557,
+            "merge": 38800,
+            "overhead": 13251
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 6,
+          "dispatches": 9,
+          "ns": {
+            "route": 287651,
+            "dispatch": 277150,
+            "gate_up": 51743181,
+            "activation": 5247101,
+            "down": 40333140,
+            "merge": 58253,
+            "overhead": 14210
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 7,
+          "dispatches": 9,
+          "ns": {
+            "route": 302427,
+            "dispatch": 262552,
+            "gate_up": 49168289,
+            "activation": 5146551,
+            "down": 37346898,
+            "merge": 41839,
+            "overhead": 13616
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 7,
+          "dispatches": 9,
+          "ns": {
+            "route": 365048,
+            "dispatch": 263541,
+            "gate_up": 49158400,
+            "activation": 5134464,
+            "down": 36523859,
+            "merge": 49426,
+            "overhead": 13335
+          }
+        }
+      ],
+      "min_cosine": 0.9906228184700012,
+      "relative_l2": 0.13698813319206238,
+      "result_sha256": "044b8013ff35a08e6df14b01161ef7b7600f5fbb1746b94362e39c7ccae73796"
+    },
+    "repeat16": {
+      "tokens": 16,
+      "distinct": 9,
+      "samples": [
+        {
+          "mode": "grouped",
+          "round": 1,
+          "dispatches": 9,
+          "ns": {
+            "route": 1297890,
+            "dispatch": 941331,
+            "gate_up": 498893622,
+            "activation": 67958907,
+            "down": 216661885,
+            "merge": 391358,
+            "overhead": 20233
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 1,
+          "dispatches": 144,
+          "ns": {
+            "route": 1428425,
+            "dispatch": 4658153,
+            "gate_up": 837115003,
+            "activation": 85366374,
+            "down": 573810053,
+            "merge": 436299,
+            "overhead": 206585
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 2,
+          "dispatches": 144,
+          "ns": {
+            "route": 1154927,
+            "dispatch": 4584036,
+            "gate_up": 820520447,
+            "activation": 82887042,
+            "down": 565600607,
+            "merge": 606979,
+            "overhead": 240767
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 2,
+          "dispatches": 9,
+          "ns": {
+            "route": 1394202,
+            "dispatch": 747997,
+            "gate_up": 535747098,
+            "activation": 65087337,
+            "down": 212810119,
+            "merge": 522991,
+            "overhead": 16985
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 3,
+          "dispatches": 9,
+          "ns": {
+            "route": 1053647,
+            "dispatch": 934403,
+            "gate_up": 577232373,
+            "activation": 68350862,
+            "down": 196030295,
+            "merge": 400015,
+            "overhead": 18980
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 3,
+          "dispatches": 144,
+          "ns": {
+            "route": 1226116,
+            "dispatch": 4721512,
+            "gate_up": 826899924,
+            "activation": 88122200,
+            "down": 565234392,
+            "merge": 587638,
+            "overhead": 218301
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 4,
+          "dispatches": 144,
+          "ns": {
+            "route": 1349445,
+            "dispatch": 4775371,
+            "gate_up": 809117547,
+            "activation": 87939143,
+            "down": 562840047,
+            "merge": 675940,
+            "overhead": 238208
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 4,
+          "dispatches": 9,
+          "ns": {
+            "route": 1254565,
+            "dispatch": 862369,
+            "gate_up": 503924151,
+            "activation": 73867581,
+            "down": 196121164,
+            "merge": 695965,
+            "overhead": 18449
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 5,
+          "dispatches": 9,
+          "ns": {
+            "route": 1276344,
+            "dispatch": 1033416,
+            "gate_up": 508471386,
+            "activation": 73331769,
+            "down": 208112094,
+            "merge": 550740,
+            "overhead": 21445
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 5,
+          "dispatches": 144,
+          "ns": {
+            "route": 1390109,
+            "dispatch": 4609919,
+            "gate_up": 816373093,
+            "activation": 85711615,
+            "down": 572410898,
+            "merge": 488824,
+            "overhead": 229617
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 6,
+          "dispatches": 144,
+          "ns": {
+            "route": 1369801,
+            "dispatch": 5535303,
+            "gate_up": 836539957,
+            "activation": 101555422,
+            "down": 587520644,
+            "merge": 603263,
+            "overhead": 279849
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 6,
+          "dispatches": 9,
+          "ns": {
+            "route": 1118612,
+            "dispatch": 909045,
+            "gate_up": 541332804,
+            "activation": 66772825,
+            "down": 212146220,
+            "merge": 640336,
+            "overhead": 20587
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 7,
+          "dispatches": 9,
+          "ns": {
+            "route": 1275546,
+            "dispatch": 870398,
+            "gate_up": 505411310,
+            "activation": 65378739,
+            "down": 197920132,
+            "merge": 324831,
+            "overhead": 17802
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 7,
+          "dispatches": 144,
+          "ns": {
+            "route": 1162851,
+            "dispatch": 4548678,
+            "gate_up": 823529192,
+            "activation": 84145856,
+            "down": 564559725,
+            "merge": 578332,
+            "overhead": 197262
+          }
+        }
+      ],
+      "min_cosine": 0.9906227588653564,
+      "relative_l2": 0.1369880884885788,
+      "result_sha256": "a26f93c299317d39a0f61370ae693850403701b441b4940548eb7955531af57d"
+    },
+    "mixed16": {
+      "tokens": 16,
+      "distinct": 106,
+      "samples": [
+        {
+          "mode": "grouped",
+          "round": 1,
+          "dispatches": 106,
+          "ns": {
+            "route": 1859619,
+            "dispatch": 4173203,
+            "gate_up": 779633694,
+            "activation": 86778874,
+            "down": 557363962,
+            "merge": 580655,
+            "overhead": 216203
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 1,
+          "dispatches": 144,
+          "ns": {
+            "route": 1722892,
+            "dispatch": 4401372,
+            "gate_up": 811471141,
+            "activation": 83818780,
+            "down": 565576047,
+            "merge": 467253,
+            "overhead": 185974
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 2,
+          "dispatches": 144,
+          "ns": {
+            "route": 1170206,
+            "dispatch": 4282779,
+            "gate_up": 798667259,
+            "activation": 84423581,
+            "down": 557370782,
+            "merge": 525260,
+            "overhead": 198024
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 2,
+          "dispatches": 106,
+          "ns": {
+            "route": 1186484,
+            "dispatch": 3530403,
+            "gate_up": 798553988,
+            "activation": 89338987,
+            "down": 515245051,
+            "merge": 587636,
+            "overhead": 159045
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 3,
+          "dispatches": 106,
+          "ns": {
+            "route": 1301978,
+            "dispatch": 3516447,
+            "gate_up": 767099000,
+            "activation": 84930952,
+            "down": 523951188,
+            "merge": 501597,
+            "overhead": 159577
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 3,
+          "dispatches": 144,
+          "ns": {
+            "route": 1218747,
+            "dispatch": 4828328,
+            "gate_up": 815298843,
+            "activation": 84632260,
+            "down": 563812351,
+            "merge": 672188,
+            "overhead": 228157
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 4,
+          "dispatches": 144,
+          "ns": {
+            "route": 1338725,
+            "dispatch": 4436944,
+            "gate_up": 823231924,
+            "activation": 83371040,
+            "down": 562693930,
+            "merge": 581178,
+            "overhead": 170407
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 4,
+          "dispatches": 106,
+          "ns": {
+            "route": 1316240,
+            "dispatch": 3491508,
+            "gate_up": 782955995,
+            "activation": 81082344,
+            "down": 526985002,
+            "merge": 494439,
+            "overhead": 148652
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 5,
+          "dispatches": 106,
+          "ns": {
+            "route": 1198467,
+            "dispatch": 3336152,
+            "gate_up": 791682209,
+            "activation": 79933145,
+            "down": 525230988,
+            "merge": 584251,
+            "overhead": 151725
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 5,
+          "dispatches": 144,
+          "ns": {
+            "route": 1283208,
+            "dispatch": 4563021,
+            "gate_up": 818427434,
+            "activation": 83948850,
+            "down": 572825356,
+            "merge": 493571,
+            "overhead": 195929
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 6,
+          "dispatches": 144,
+          "ns": {
+            "route": 1312479,
+            "dispatch": 4419216,
+            "gate_up": 841732178,
+            "activation": 85496420,
+            "down": 569347815,
+            "merge": 522256,
+            "overhead": 237515
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 6,
+          "dispatches": 106,
+          "ns": {
+            "route": 1244337,
+            "dispatch": 3517733,
+            "gate_up": 766584702,
+            "activation": 77649575,
+            "down": 516036051,
+            "merge": 694408,
+            "overhead": 155261
+          }
+        },
+        {
+          "mode": "grouped",
+          "round": 7,
+          "dispatches": 106,
+          "ns": {
+            "route": 1493139,
+            "dispatch": 3499951,
+            "gate_up": 761117945,
+            "activation": 76539842,
+            "down": 513791481,
+            "merge": 497888,
+            "overhead": 149736
+          }
+        },
+        {
+          "mode": "serial",
+          "round": 7,
+          "dispatches": 144,
+          "ns": {
+            "route": 1258205,
+            "dispatch": 4512164,
+            "gate_up": 808081715,
+            "activation": 83480703,
+            "down": 562737375,
+            "merge": 653451,
+            "overhead": 206457
+          }
+        }
+      ],
+      "min_cosine": 0.9902247190475464,
+      "relative_l2": 0.11518219113349915,
+      "result_sha256": "2317e67ead4997f354bc3363d9aca9a2423e0a9722863a9979a7a94622b3f3f4"
+    }
+  }
+}

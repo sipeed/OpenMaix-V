@@ -1,0 +1,8 @@
+# Core offline tools (guide.py, llm_ops.py, lab.py, schedule.py, trace_summary.py)
+# use Python 3.10+ standard library only (zero third-party dependencies required).
+#
+# Install these packages before running the full suite.
+# Some tests require NumPy even during setup.
+numpy>=1.24
+onnx>=1.14
+flatbuffers>=23.0

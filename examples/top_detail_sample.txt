@@ -1,0 +1,12 @@
+# origin: example_procfs
+# Illustrative /proc/ax_proc/npu/top_detail format sample (offline example, not a board benchmark result).
+# Columns match MaixStation /proc/ax_proc/npu/top_detail: task_id start waiting prepare_ns running_ns queue name status [pid] [extra]
+task_id        start           waiting             prepare_ns          running_ns          queue     name                 status    pid                extra
+100001         5000000000      18                  24500               285000              0         line_demo.axmodel/0  COMPLETED 4201               120.500
+100002         5000000420      15                  22100               281400              0         line_demo.axmodel/0  COMPLETED 4201               118.250
+100003         5000000830      14                  21800               283200              0         line_demo.axmodel/0  COMPLETED 4201               119.000
+100004         5000001250      16                  23000               287900              1         line_demo.axmodel/0  COMPLETED 4201               121.125
+100005         5000001700      22                  26400               842000              0         proj_demo.axmodel/0  COMPLETED 4201               154.625
+100006         5000002680      20                  25100               836500              0         proj_demo.axmodel/0  COMPLETED 4201               148.500
+100007         5000003640      21                  25900               849100              1         proj_demo.axmodel/0  COMPLETED 4201               156.000
+100008         5000004620      19                  24800               839800              1         proj_demo.axmodel/0  COMPLETED 4201               150.250

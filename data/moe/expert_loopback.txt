@@ -1,0 +1,8 @@
+serial 0 calls 27 route_us 847.9 sync_us 3682550.5 total_us 3694134.7 verified 2048
+serial 1 calls 27 route_us 1023.8 sync_us 3653256.4 total_us 3664196.1 verified 2048
+serial 2 calls 27 route_us 869.9 sync_us 3555047.5 total_us 3565894.4 verified 2048
+serial 3 calls 27 route_us 798.1 sync_us 3601759.8 total_us 3613146.0 verified 2048
+grouped 0 calls 11 route_us 909.5 sync_us 3262402.5 total_us 3273317.9 verified 2048
+grouped 1 calls 11 route_us 831.6 sync_us 3243759.5 total_us 3254670.8 verified 2048
+grouped 2 calls 11 route_us 949.1 sync_us 3293336.9 total_us 3303625.7 verified 2048
+grouped 3 calls 11 route_us 862.7 sync_us 3230444.0 total_us 3240835.4 verified 2048

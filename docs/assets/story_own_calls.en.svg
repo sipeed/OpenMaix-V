@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">OpenMaix-V Self-Compiled 5-Layer stories260K on MaixStation (8-Step Median, ms/tok)</title>
+<desc id="desc">OpenMaix-V self-compiled NPU graphs · 8/8 tokens exact and byte-identical to self-sim trace in every build</desc>
+<style>
+text{font:12px "Noto Sans CJK SC","Microsoft Yahei",sans-serif;fill:#142e43}
+.h{font-weight:700;font-size:15px;text-anchor:middle}
+.sub{font-size:11.5px;fill:#425c72;text-anchor:middle}
+.rowt{font-weight:700;font-size:12.5px}
+.val{font-size:11px;font-weight:600;fill:#142e43}
+.foot{font-size:10.8px;fill:#425c72;text-anchor:middle}
+.bg{fill:#e8eff5}.c_tot{fill:#193d59}.c_api{fill:#116856}.c_rest{fill:#c27c2c}
+</style>
+<rect width="920" height="540" rx="14" fill="#f5f8fa"/>
+<text x="460" y="28" class="h">OpenMaix-V Self-Compiled 5-Layer stories260K on MaixStation (8-Step Median, ms/tok)</text>
+<text x="460" y="47" class="sub">OpenMaix-V self-compiled NPU graphs · 8/8 tokens exact and byte-identical to self-sim trace in every build</text>
+<rect class="c_tot" x="155" y="59" width="13" height="10" rx="2"/>
+<text x="174" y="68" style="font-size:11px;fill:#425c72">Full-step median</text>
+<rect class="c_api" x="345" y="59" width="13" height="10" rx="2"/>
+<text x="364" y="68" style="font-size:11px;fill:#425c72">Sync NPU API median</text>
+<rect class="c_rest" x="555" y="59" width="13" height="10" rx="2"/>
+<text x="574" y="68" style="font-size:11px;fill:#425c72">Rest (copy/pack/host) median</text>
+<rect x="26" y="78" width="868" height="412" rx="10" fill="#ffffff" stroke="#bccfda" stroke-width="1.5"/>
+<text x="48" y="104" class="rowt">Linear 34 calls/step (Run A)</text>
+<rect class="bg" x="48" y="112" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="112" width="261.4" height="11" rx="3"/>
+<text x="570" y="121.5" class="val">6.150 ms (6.07–6.67)</text>
+<rect class="bg" x="48" y="127" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="127" width="163.2" height="9" rx="2"/>
+<text x="570" y="135" class="val">API 3.840 ms · Rest 2.320 ms</text>
+<rect class="bg" x="48" y="139" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="139" width="98.6" height="9" rx="2"/>
+<text x="48" y="172" class="rowt">Linear 21 calls/step (Run A, −21.7%)</text>
+<rect class="bg" x="48" y="180" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="180" width="204.4" height="11" rx="3"/>
+<text x="570" y="189.5" class="val">4.810 ms (4.27–5.81)</text>
+<rect class="bg" x="48" y="195" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="195" width="124.5" height="9" rx="2"/>
+<text x="570" y="203" class="val">API 2.930 ms · Rest 1.890 ms</text>
+<rect class="bg" x="48" y="207" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="207" width="80.3" height="9" rx="2"/>
+<text x="48" y="240" class="rowt">Fused 21 calls/step (Run B, RMSNorm+SiLU+Res on NPU)</text>
+<rect class="bg" x="48" y="248" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="248" width="184.9" height="11" rx="3"/>
+<text x="570" y="257.5" class="val">4.350 ms (4.234–5.045)</text>
+<text x="48" y="272" style="font-size:10.8px;fill:#60778a">(API / host split not recorded)</text>
+<text x="48" y="296" class="rowt">Heads 1-head · 61 calls/step (Run C, RoPE+Attn on NPU)</text>
+<rect class="bg" x="48" y="304" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="304" width="479.7" height="11" rx="3"/>
+<text x="570" y="313.5" class="val">11.286 ms (10.729–11.771)</text>
+<rect class="bg" x="48" y="319" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="319" width="315.5" height="9" rx="2"/>
+<text x="570" y="327" class="val">API 7.423 ms · Rest 3.817 ms</text>
+<rect class="bg" x="48" y="331" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="331" width="162.2" height="9" rx="2"/>
+<text x="48" y="364" class="rowt">Heads 2-head · 41 calls/step (Run C, 2-core Attn)</text>
+<rect class="bg" x="48" y="372" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="372" width="339.7" height="11" rx="3"/>
+<text x="570" y="381.5" class="val">7.993 ms (7.766–9.612)</text>
+<rect class="bg" x="48" y="387" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="387" width="215.3" height="9" rx="2"/>
+<text x="570" y="395" class="val">API 5.065 ms · Rest 2.905 ms</text>
+<rect class="bg" x="48" y="399" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="399" width="123.5" height="9" rx="2"/>
+<text x="48" y="432" class="rowt">Heads 4-head · 31 calls/step (Run C, 4-core Attn)</text>
+<rect class="bg" x="48" y="440" width="510" height="11" rx="3"/>
+<rect class="c_tot" x="48" y="440" width="276.0" height="11" rx="3"/>
+<text x="570" y="449.5" class="val">6.494 ms (6.444–7.355)</text>
+<rect class="bg" x="48" y="455" width="510" height="9" rx="2"/>
+<rect class="c_api" x="48" y="455" width="173.1" height="9" rx="2"/>
+<text x="570" y="463" class="val">API 4.072 ms · Rest 2.430 ms</text>
+<rect class="bg" x="48" y="467" width="510" height="9" rx="2"/>
+<rect class="c_rest" x="48" y="467" width="103.3" height="9" rx="2"/>
+<text x="460" y="510" class="foot">Host retains embedding lookup, pos tables, KV cache, packing, checks &amp; argmax; Fused 21-call (Run B) had no API/host split.</text>
+<text x="460" y="527" class="foot">Note: Do not sum separate medians or attribute cross-run deltas to one factor; fixed BOS=1 8-step decode only.</text>
+</svg>

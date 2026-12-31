@@ -1,0 +1,20 @@
+# One 8-dimensional head, 8 positions. K is time-major and V is dimension-major.
+# Unused time slots have zero K/V and Mask=-100. Valid log2 scores must stay in [-60,60].
+input Q f32 8
+input K f32 64
+input V f32 64
+input Factor f32 8
+input Mask f32 8
+input Pad f32 8
+input Table u8 1728
+rowmul KQ K Q
+rowsum Scores KQ
+fma Bits Scores Factor Mask
+exp2 Numerator Bits Table
+sum Z Numerator
+add Safe Z Pad
+recip Inv Safe
+scale Probability Numerator Inv
+rowmul Weighted V Probability
+rowsum Y Weighted
+return Scores Probability Y
