@@ -49,7 +49,10 @@ def schedule(inputs,jobs,outputs,input_offsets=None,output_base=0,*,compact=Fals
     image.extend(bytes(-len(image)%32))
     return lanes,struct.unpack('<%dQ'%(len(image)//8),image),inp,out
 
-def compile_source(source,defs=(),*,replica=0):
+def compile_source(source,defs=(),*,replica=0,fuse=False):
+    if fuse:
+        from .fuse import fuse_tables
+        source=fuse_tables(source,defs)
     check(type(replica)==int and 0<=replica<4,"replica index")
     check(0<len(source)<=16384,'source length')
     params={}
@@ -58,6 +61,7 @@ def compile_source(source,defs=(),*,replica=0):
         check(sep and key.isidentifier() and key not in params and re.fullmatch('[1-9][0-9]{0,4}',s),'definition')
         params[key]=s
     names={}
+    allocs=[]
     used=set()
     inputs=[]
     outputs=[]
@@ -70,6 +74,7 @@ def compile_source(source,defs=(),*,replica=0):
         check(0<size<=98304 and size%32==0 and cursor+size<=0x90000,'tensor size or alignment')
         a=cursor
         names[name]=(dtype,n,a,size)
+        allocs.append((name,a,size))
         cursor+=size
         return a
     for line in source.splitlines():
@@ -97,14 +102,28 @@ def compile_source(source,defs=(),*,replica=0):
             check(all(v in names for v in sources) and re.fullmatch('[0-9]{1,5}',offset) and re.fullmatch('[1-9][0-9]{0,4}',length),'view operands')
             kind,_,base,_=names[sources[0]]
             end=base
+            seen=set()
+            prev=None
             for v in sources:
+                if v in seen:
+                    raise ValueError(f'noncontiguous view: duplicate source {v} (views require distinct back-to-back tensors)')
+                seen.add(v)
                 t,_,addr,size=names[v]
-                check(t==kind and addr==end,'noncontiguous view')
+                if t!=kind:
+                    raise ValueError(f'noncontiguous view: dtype mismatch on {v} ({t} != {kind})')
+                if addr!=end:
+                    if addr<end:
+                        raise ValueError(f'noncontiguous view: {v} at 0x{addr:x} precedes {prev} ending at 0x{end:x} (order sources by allocation)')
+                    between=[f'{nm}({sz}B)' for nm,a,sz in allocs if end<=a<addr]
+                    gap=f'; intervening: {", ".join(between)}' if between else f' ({addr-end}B gap)'
+                    raise ValueError(f'noncontiguous view: {v} at 0x{addr:x} does not follow {prev} ending at 0x{end:x}{gap}')
                 end+=size
+                prev=v
             width={'bf16':2,'f32':4,'u8':1}[kind]
             addr=base+width*int(offset)
             size=width*int(length)
-            check(addr%32==size%32==0 and addr+size<=end,'view bounds')
+            if addr%32 or size%32 or addr+size>end:
+                raise ValueError(f'view bounds: {dest} offset={offset} ({width*int(offset)}B) length={length} ({size}B) exceeds {end-base}B or 32B alignment')
             names[dest]=(kind,int(length),addr,size)
         elif op=='repeat':
             from .repeat import program
